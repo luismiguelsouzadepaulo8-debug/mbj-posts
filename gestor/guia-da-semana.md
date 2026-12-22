@@ -22,6 +22,12 @@ Padrão: REEL curto, que começa com pergunta, número, duelo ou prejuízo nos 2
 - Reel passo a passo longo ("Como instalar uma porta"): 296. E a loja não instala: evitar tutoriais de instalação.
 - Carrosséis em geral ficam entre 60 e 300 de alcance. O carrossel "Seu telhado pode estar com os dias contados" (21/12) teve só 63.
 
+## Horários de postagem (horário de Sobral)
+- Carrossel: 11h30 (seg a sex) · 9h (sábado)
+- Reel: 18h30 (seg, qua e sex)
+- Motivo: ainda não temos dados por horário; testar o almoço para carrossel e o fim do expediente para reel. O gestor ajusta com os dados das próximas semanas (alcance por horário de publicação; se o Instagram estiver no Metricool, usar getBestTimeToPostByNetwork).
+- Hoje (terça, 22/12) é exceção: carrossel extra às 18h30, para começar já.
+
 ## Regras desta semana
 - O tema "mista x maçaranduba" já foi usado 4 vezes no último mês: NÃO usar de novo por 3 semanas.
 - Todo post termina com uma pergunta para o público comentar (os comentários estão quase em zero).
