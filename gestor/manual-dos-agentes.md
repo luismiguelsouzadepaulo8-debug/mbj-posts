@@ -74,4 +74,46 @@ Regra de segurança: os agentes NUNCA instalam nem rodam código ou skill de ter
 - 23/12/2026 — charlie947/social-media-skills (MIT): gerar 6 ganchos de ângulos diferentes; conferir cada lâmina renderizada no tamanho real e no do feed. → aplicado na seção 3.
 - 23/12/2026 — vyralcontent/content-skills, viral-short-form (MIT): tipos de gancho (resposta escondida, prejuízo, contra o senso comum); estrutura gancho → tensão → resposta → chamada; mirar salvamentos e assistir até o fim. → aplicado na seção 3.
 - 23/12/2026 — terminalskills/skills, instagram-marketing: palavras de busca na legenda e no texto da tela; evitar isca de engajamento, baixa resolução e marca d'água. → aplicado na seção 3.
+- 23/12/2026 (pedido do Luis, viralização e algoritmo) — lidas no GitHub, sem instalar nem rodar nada, e aplicadas na seção 6: Jakeschincariol/instagram-agent-skill (MIT): zona segura, 6 palavras por tela, lâmina 2 como capa, comparar com a média da conta. Ootto-AI/claude-virality-skill (MIT): primeiro quadro em movimento e algo forte antes de 3 s. social-media-skills/skills (MIT): "quem manda para quem", entender sem som, copiar o mecanismo e não o post.
+- Lida e não usada: vnklab/claude-smm-skills (sem licença; afirma fórmulas e pesos do algoritmo que não deu para confirmar).
 - Vistas e não usadas: marcolang/marketing-skills e happycapy-ai/world-class-carousel (regras completas não acessíveis; carrossel de 7 a 10 lâminas fica como ideia de teste, ainda não aprovada). Atenção: há aviso de skills maliciosas no skills.sh, então nada é instalado.
+
+## 6. Algoritmo e viralização (pedido do Luis em 23/12/2026)
+Nada aqui garante viralizar. São práticas de skills públicas (fontes na seção 5) cruzadas com os números da loja. As regras das seções 1 e 2 e o guia da semana valem mais que esta seção.
+
+Como o alcance funciona
+- O Instagram mostra o post para um grupo pequeno e aumenta se as pessoas assistem, mandam para alguém, salvam e curtem. Quem não segue a loja chega principalmente por reels.
+- Na loja (24/11 a 22/12, só 10 reels): os 4 reels com até 45% de pulos nos 3 primeiros segundos alcançaram 1.102 ou mais; os outros 6 ficaram em 561 ou menos. O começo é a prioridade.
+- Cada formato tem um trabalho: reel traz gente nova; carrossel serve para salvar e consultar.
+
+Reel: os 3 primeiros segundos
+- O primeiro quadro já tem movimento e mostra algo que a pessoa reconhece na hora (telhado, porta, madeira rachando). Nunca tela preta, vazia, cartela parada ou logo entrando.
+- Algo forte acontece antes de 3 segundos: quebra, cai, afunda, racha, muda, ou um número sobe e trava.
+- A primeira palavra falada sai em até meio segundo e já é o assunto. Sem saudação e sem "neste vídeo".
+- Gancho escrito em até 6 palavras, grande e com contraste, visível desde o primeiro quadro. O texto falado e o da tela são escritos separados.
+- Fale da casa e da obra da pessoa ("sua casa", "seu telhado"), não da loja.
+
+Reel: segurar até o fim
+- Uma ideia só por reel. Duas ideias são dois reels.
+- A imagem muda a cada frase, ou no máximo a cada 2 a 4 segundos.
+- Tem que dar para entender sem som, só com o texto da tela.
+- Zona segura em 1080 x 1920: texto entre y = 230 e y = 1440, deixando livres os 230 px da direita.
+- A última frase repete uma palavra do gancho, para emendar no começo.
+
+Fazer a pessoa mandar para alguém
+- Antes de escrever, responda: "quem mandaria isso para quem, e por quê?" (ex.: a esposa para o marido que está construindo; o dono da obra para o pedreiro). Sem resposta clara, troque o ângulo.
+- Um pedido só no final: mandar, comentar 1 palavra ou salvar. Nunca os três juntos.
+
+Carrossel
+- A lâmina 2 também funciona como capa, porque o Instagram pode mostrar o post de novo a partir dela. Nada de introdução nela.
+- Quando couber, a penúltima lâmina resume tudo para a pessoa salvar ou tirar print. Manter o total de lâminas pedido na tarefa.
+- Texto da capa longe das bordas (120 px), porque a grade do perfil corta.
+
+Não repetir fórmula
+- Alternar o tipo de gancho: não usar o mesmo tipo em dois reels seguidos.
+- Aprender com post que foi bem é copiar o mecanismo (tipo de gancho, ritmo), nunca o vídeo, o texto ou a voz de outra pessoa.
+- Um post que foi bem é só um caso. Vira padrão quando se repete em vários, comparado com a média da própria conta.
+
+Honestidade
+- Nunca inventar número, cliente, teste ou resultado. Exagero que engana derruba o alcance e a confiança.
+- Imagem, vídeo ou voz de IA que pareça real precisa do rótulo de IA do Instagram; sem ele o post pode deixar de ser recomendado. Avisar o Luis para marcar ao aprovar.
