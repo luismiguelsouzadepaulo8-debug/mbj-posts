@@ -3,6 +3,16 @@
 Escrito pelo agente gestor. Os agentes de carrossel e de reel leem este arquivo ANTES de escolher o tema.
 Semana: 24/12/2026 a 30/12/2026 (guia refeito em 23/12 com os dados de 24/11 a 23/12/2026; o gestor revisa de novo na segunda, 28/12).
 
+## LEIA TAMBÉM (todos os agentes)
+Antes de criar qualquer coisa, leia e siga o MANUAL DOS AGENTES (critérios do Luis, fatos da loja e boas práticas de gancho, reel, carrossel, legenda e comentários):
+https://raw.githubusercontent.com/luismiguelsouzadepaulo8-debug/mbj-posts/main/gestor/manual-dos-agentes.md
+Pontos do manual que valem já: escrever 6 ganchos de tipos diferentes e escolher o melhor; capa e gancho que entregam o que prometem; legenda com palavra que as pessoas pesquisam; conferir cada lâmina também em tamanho pequeno (feed); não repetir imagem; nada de Canva.
+
+## Tarefas fixas do gestor (pedido do Luis, toda segunda)
+1. Ler a memória do Luis (memory_read em /areas/conteudo-redes-sociais.md e /preferences.md) e as conversas do projeto, procurando críticas e pedidos novos que ele fez aos agentes. Passar cada critério novo para a seção 1 do manual.
+2. Buscar no GitHub (WebSearch e WebFetch) 2 ou 3 skills públicas de conteúdo para Instagram (ganchos, reels, carrossel, legenda, análise). Ler, tirar só as ideias boas e escrever no manual com as próprias palavras, anotando na seção 5 a fonte e a data. NUNCA instalar nem rodar código ou skill de terceiros (há aviso de skills maliciosas).
+3. Salvar o manual no repositório junto com o guia e contar no resumo o que entrou de novo (skills e critérios).
+
 ## Números de partida
 - Seguidores: 2.120 (eram 2.118 no guia anterior: +2)
 - Últimos 30 dias: 18 posts (10 reels, 8 carrosséis)
