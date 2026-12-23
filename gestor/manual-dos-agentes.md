@@ -23,7 +23,8 @@ Visual (carrossel)
 
 Reels
 - Até 15 segundos, informativos, com gancho forte (os reels com vídeos reais do TikTok não viralizaram, então ele voltou para o reel informativo).
-- Visual em animação 3D, não montagem de fotos (23/12/2026). Referência: v/2026-12-19/telhado.mp4 neste repositório.
+- Formato livre: o que vale é a chance de alcançar gente ("não necessariamente precisa ser em 3D, eu quero mesmo é que viralize", 23/12/2026). Escolha o que melhor entrega o gancho: animação 3D, vídeo ou fotos reais com movimento, ou texto animado. Explique a escolha em uma linha ao apresentar o reel.
+- Varie o formato entre os reels, para comparar o alcance. Referência de 3D: v/2026-12-19/telhado.mp4 neste repositório.
 - Susto com prejuízo concreto pode. Meme só de vez em quando.
 - Narração com a voz "Madeirito" do ElevenLabs.
 - Sem música (ele coloca depois no Instagram).
