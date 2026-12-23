@@ -1,50 +1,58 @@
 # Guia da semana — Madeireira Bom Jesus (@madeireirabomjesus)
 
 Escrito pelo agente gestor. Os agentes de carrossel e de reel leem este arquivo ANTES de escolher o tema.
-Semana: 23/12/2026 a 28/12/2026 (primeiro guia, feito com os dados de 22/11 a 21/12/2026).
+Semana: 24/12/2026 a 30/12/2026 (guia refeito em 23/12 com os dados de 24/11 a 23/12/2026; o gestor revisa de novo na segunda, 28/12).
 
 ## Números de partida
-- Seguidores: 2.118 · posts publicados no total: 108
+- Seguidores: 2.120 (eram 2.118 no guia anterior: +2)
 - Últimos 30 dias: 18 posts (10 reels, 8 carrosséis)
-- Alcance médio por reel: ~640 pessoas (os 4 melhores: 1.100 a 1.280)
-- Alcance médio por carrossel: ~170 pessoas
-- Comentários: quase zero em todos os posts. Seguidores ganhos direto pelos posts: zero registrados.
+- Alcance médio por reel: ~645 pessoas (os 4 melhores: 1.100 a 1.280; os outros: 190 a 560)
+- Alcance médio por carrossel: ~160 pessoas. Os 2 últimos foram os piores do mês: 74 (21/12) e 66 (22/12).
+- Última semana (16 a 23/12): só 1 reel ("10 anos em 10 segundos", 1.102) e 3 carrosséis (222, 74 e 66).
+- Comentários: zero em todos os posts da última semana. Salvamentos: 3 por post, mesmo nos fracos.
+- Google (Metricool): sem dados de visualizações, ligações, rotas nem avaliações novas no período.
 
 ## O que funcionou (repetir o estilo, não o assunto)
-1. "Quanto pesa o telhado da sua casa?" — 1.277 de alcance, 48 curtidas, 6 compartilhamentos. Gancho: pergunta com número surpreendente.
-2. "Madeira mista ou maçaranduba: quem aguenta mais?" — 1.182. Gancho: duelo / desafio.
-3. "Esse erro custou um carro!" — 1.138. Gancho: prejuízo concreto e chocante.
-4. "10 anos em 10 segundos" — 1.100. Gancho: antes x depois no tempo.
-Padrão: REEL curto, que começa com pergunta, número, duelo ou prejuízo nos 2 primeiros segundos.
+1. "Quanto pesa o telhado da sua casa?" — 1.280. Gancho: pergunta com número surpreendente.
+2. "Madeira mista ou maçaranduba: quem aguenta mais?" — 1.182. Gancho: duelo.
+3. "Esse erro custou um carro!" — 1.140. Gancho: prejuízo concreto.
+4. "10 anos em 10 segundos" — 1.102 (19/12). Gancho: antes x depois no tempo.
+Padrão: REEL curto que começa com pergunta, número, duelo ou prejuízo nos 2 primeiros segundos. Reels assim fazem 5 a 7 vezes o alcance de um carrossel.
 
 ## O que não funcionou
-- Reels que começam explicando ou com o nome da loja ("Da árvore pro seu telhado", "Como sua casa fica de pé?", "POV madeira barata"): ~200 de alcance.
-- Reel passo a passo longo ("Como instalar uma porta"): 296. E a loja não instala: evitar tutoriais de instalação.
-- Carrosséis em geral ficam entre 60 e 300 de alcance. O carrossel "Seu telhado pode estar com os dias contados" (21/12) teve só 63.
+- Reels que começam explicando ou com o nome da loja ("Da árvore pro seu telhado", 230; "Como sua casa fica de pé?", 188; "POV madeira barata", 205).
+- Tutorial longo ("Como instalar uma porta", 306). A loja não instala: nada de tutorial de instalação.
+- Carrosséis com capa de lista/aviso genérico ("Seu telhado pode estar com os dias contados", 74; "Antes de comprar madeira, responda 3 perguntas", 66). Postados perto das 17h, o pior horário dos carrosséis até agora.
+- Pouco reel: só 1 reel nos últimos 12 dias. Reel é o que traz gente nova.
 
 ## Horários de postagem (horário de Sobral)
-- Carrossel: 11h30 (seg a sex) · 9h (sábado)
-- Reel: 18h30 (seg, qua e sex)
-- Motivo: ainda não temos dados por horário; testar o almoço para carrossel e o fim do expediente para reel. O gestor ajusta com os dados das próximas semanas (alcance por horário de publicação; se o Instagram estiver no Metricool, usar getBestTimeToPostByNetwork).
-- Hoje (terça, 22/12) é exceção: carrossel extra às 18h30, para começar já.
+- Carrossel: 11h30 (seg a sex) · 9h (sábado) — SEM MUDANÇA
+- Reel: 18h30 (seg, qua e sex) — SEM MUDANÇA
+- Motivo: os carrosséis das 14h-15h tiveram ~220 de alcance e os das 17h, 66-74; o 11h30 ainda não foi testado, então fica mais uma semana para comparar. Nos reels, os dois melhores recentes saíram no fim da tarde/noite (17h40 e 20h30), então 18h30 continua.
+- Metricool ainda não tem o Instagram ligado: sem "melhor horário" de lá.
+- Feriados: 25/12 (Natal) e 01/01 (Ano Novo) — posta no horário normal, mas NÃO dizer "venha hoje na loja"; chamar para o WhatsApp.
 
 ## Regras desta semana
-- O tema "mista x maçaranduba" já foi usado 4 vezes no último mês: NÃO usar de novo por 3 semanas.
-- Todo post termina com uma pergunta para o público comentar (os comentários estão quase em zero).
-- Em todo reel: gancho em até 2 segundos, até 15 segundos, texto grande na tela, sem começar com o nome da loja.
-- Carrosséis: capa com promessa clara ("3 coisas que...", "Antes de comprar..."), e o último slide pede para SALVAR o post.
-- Endereço certo nas legendas: Av. Sen. José Ermírio de Moraes, 63 (não 64).
-- Nunca preço. Nada de tutorial de instalação.
+- "Mista x maçaranduba" e "cupim" já foram usados demais: NÃO usar até 18/01.
+- ANTES de escolher o tema: veja os posts publicados desde 22/12 e PULE qualquer tema desta lista que já tenha saído (ex.: o carrossel e o reel de 23/12, se forem aprovados). Use o próximo da lista; se acabar, use o tema reserva.
+- Capa de carrossel = gancho de reel: pergunta com número ou duelo em até 6 palavras (ex.: "Barro ou PVC: qual esquenta menos?"). Nada de "Confira", "Saiba", "Dicas".
+- Todo post termina com uma pergunta fácil de responder com 1 palavra (ex.: "Barro ou PVC? Comenta aí"). Os comentários estão em zero.
+- Carrossel: último slide pede para SALVAR (os salvamentos são o ponto forte).
+- Reel: gancho em até 2 segundos, até 15 segundos, texto grande na tela, sem começar com o nome da loja.
+- Clima: a quadra chuvosa do Ceará começa em janeiro/fevereiro. Pode usar "antes da chuva" como gancho, sempre dizendo que a avaliação do telhado é com um profissional.
+- Fixas: endereço Av. Senador José Ermírio de Moraes, 63 (não 64) · nunca preço · a loja não instala nem mede · não vende calha, rufo, cimento, areia · maçaranduba cortada de 2,5 m a 8 m · sem números de dimensionamento estrutural (bitola, vão, espaçamento): o cálculo é do profissional.
 
-## Temas da semana (sem repetição)
-Reels (seg, qua, sex):
-- R1: "Quanto de madeira vai num telhado de 50 m²?" — curiosidade com número (sem dimensionar: dizer que o cálculo certo é com o vendedor/profissional).
-- R2: "Porta de madeira x porta de alumínio: qual dura mais?" — duelo.
-- R3: "O cupim come sua casa em quanto tempo?" — prejuízo/curiosidade, terminando com maçaranduba e cuidados.
-Carrosséis (seg a sáb):
-- C1: "3 perguntas pra fazer antes de comprar madeira"
-- C2: "Porta sob medida: como medir o vão em 3 passos" (medir é com o cliente; a loja não mede)
-- C3: "Caibro, ripa ou linha? Pra que serve cada um"
-- C4: "Telha colonial x telha PVC: quando usar cada uma"
-- C5: "Madeira plainada: o que é e quando vale a pena"
-- C6: "Prego certo pra maçaranduba: ripal, caibral e linhal"
+## Temas da semana (sem repetição com os últimos 30 dias)
+Reels (seg, qua, sex — na ordem; pule os já publicados):
+- R1: "Chuva vem aí: seu telhado aguenta?" — pergunta + prejuízo (goteira, peça podre). Mostrar telhado bom x telhado ruim; fechar com "chame um profissional pra olhar e compre a madeira certa".
+- R2: "Porta de madeira x porta de alumínio: qual dura mais?" — duelo. Sem preço; falar de durabilidade, conserto e sob medida (madeira) x medida padrão (alumínio).
+- R3: "3 erros de quem começa obra em janeiro" — prejuízo/ano novo: comprar madeira úmida, deixar madeira no sol e chuva, pedir sem a medida certa. Sem números estruturais.
+- Reserva: "Por que a maçaranduba afunda na água?" — curiosidade com teste visual (madeira densa/pesada x pinus que boia).
+Carrosséis (seg a sáb — na ordem; pule os já publicados):
+- C1: "Porta sob medida: como medir o vão em 3 passos" (quem mede é o cliente ou o profissional dele; a loja não mede)
+- C2: "4 melhorias de madeira pra casa em 2027" — porta nova, janela de madeira, caramanchão, forra e alizar (sem preço, sem instalação)
+- C3: "Telha de barro ou PVC: qual esquenta menos?" — quando usar cada uma (telha colonial de Russas x PVC)
+- C4: "Bruta ou plainada: qual a diferença?" — o que é madeira plainada e quando vale a pena
+- C5: "Ripal, caibral ou linhal: qual prego vai onde?" — prego Gerdau certo para cada peça
+- C6: "Forra e alizar: por que a porta fica feia sem eles?" — o acabamento que esconde a emenda da parede
+- Reserva: "Madeirite ou pinus: qual usar em fôrma e tapume?"
