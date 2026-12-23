@@ -53,11 +53,11 @@ Padrão: REEL curto que começa com pergunta, número, duelo ou prejuízo nos 2 
 - Fixas: endereço Av. Senador José Ermírio de Moraes, 63 (não 64) · nunca preço · a loja não instala nem mede · não vende calha, rufo, cimento, areia · maçaranduba cortada de 2,5 m a 8 m · sem números de dimensionamento estrutural (bitola, vão, espaçamento): o cálculo é do profissional.
 
 ## Temas da semana (sem repetição com os últimos 30 dias)
-Reels (seg, qua, sex — na ordem; pule os já publicados):
-- R1: "Chuva vem aí: seu telhado aguenta?" — pergunta + prejuízo (goteira, peça podre). Mostrar telhado bom x telhado ruim; fechar com "chame um profissional pra olhar e compre a madeira certa".
-- R2: "Porta de madeira x porta de alumínio: qual dura mais?" — duelo. Sem preço; falar de durabilidade, conserto e sob medida (madeira) x medida padrão (alumínio).
-- R3: "3 erros de quem começa obra em janeiro" — prejuízo/ano novo: comprar madeira úmida, deixar madeira no sol e chuva, pedir sem a medida certa. Sem números estruturais.
-- Reserva: "Por que a maçaranduba afunda na água?" — curiosidade com teste visual (madeira densa/pesada x pinus que boia).
+Reels (COM DATA MARCADA pelo gestor em 23/12: siga a data, não conte R1, R2, R3):
+- SEXTA 25/12, 18h30 (R1, versão de Natal): "E se o Papai Noel cair do seu telhado?" — pergunta + prejuízo, em tom leve. O trenó pousa, a madeira ruim cede, o Papai Noel escorrega e fica bem (sem susto pesado no Natal); no telhado com madeira boa, nada acontece. Fechar com "a chuva vem aí: chame um profissional pra olhar o seu". Formato: animação simples; plano B, texto animado. Não repetir o ângulo de peso ("quanto pesa o telhado"), não dizer que é seguro subir no telhado, sem número estrutural, sem "venha hoje": só WhatsApp. Conta como o meme da quinzena.
+- SEGUNDA 28/12, 18h30 (R3): erro de quem começa obra em janeiro, com gancho de PREJUÍZO, não de lista (ex.: "Esse erro estraga a madeira antes da obra começar"). Conteúdo: comprar madeira úmida, deixar no sol e na chuva, pedir sem a medida certa. Sem números estruturais.
+- QUARTA 30/12, 18h30 (reserva): "Por que a maçaranduba afunda na água?" — curiosidade com teste visual (madeira densa/pesada x pinus que boia). Se o gestor atualizar o guia na segunda, vale o novo.
+- R2 (porta de madeira x alumínio) JÁ SAIU em 23/12: não repetir.
 Carrosséis (seg a sáb — na ordem; pule os já publicados):
 - C1: "Porta sob medida: como medir o vão em 3 passos" (quem mede é o cliente ou o profissional dele; a loja não mede)
 - C2: "4 melhorias de madeira pra casa em 2027" — porta nova, janela de madeira, caramanchão, forra e alizar (sem preço, sem instalação)
