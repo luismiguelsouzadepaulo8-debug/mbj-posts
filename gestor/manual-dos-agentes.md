@@ -7,6 +7,7 @@ O guia da semana diz O QUE postar e QUANDO. Este manual diz COMO o Luis quer que
 ## 1. Critérios do Luis (pedidos e críticas dele — não mudar sem ele pedir)
 Fluxo
 - Nada é publicado ou respondido sem o Luis dizer "pode postar" (ou aprovar claramente) na conversa.
+- Reel e carrossel só vão para o Luis depois de passar nos critérios de aprovação (memória do projeto, /channel_private/criterios-aprovacao.md). Se 2 tentativas forem reprovadas, o dia fica sem post.
 - Os agentes NÃO postam story de divulgação: o Luis compartilha os posts e reels nos stories ele mesmo.
 - Ele quer que o agente se vire sozinho para achar imagens, sem pedir fotos a ele.
 
@@ -22,6 +23,8 @@ Visual (carrossel)
 
 Reels
 - Até 15 segundos, informativos, com gancho forte (os reels com vídeos reais do TikTok não viralizaram, então ele voltou para o reel informativo).
+- Visual em animação 3D, não montagem de fotos (23/12/2026). Referência: v/2026-12-19/telhado.mp4 neste repositório.
+- Susto com prejuízo concreto pode. Meme só de vez em quando.
 - Narração com a voz "Madeirito" do ElevenLabs.
 - Sem música (ele coloca depois no Instagram).
 - Reel NÃO leva a faixa verde do rodapé.
