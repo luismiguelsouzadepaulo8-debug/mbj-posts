@@ -1,0 +1,17 @@
+[
+ {
+  "nome": "final-reel",
+  "tipo": "final_reel",
+  "titulo": [
+   "Manda pra",
+   "quem tá construindo"
+  ],
+  "fotos": [
+   {
+    "arquivo": "../cenas/madeirito-celular.jpg",
+    "tamanho": "1080px auto",
+    "posicao": "0 -60px"
+   }
+  ]
+ }
+]

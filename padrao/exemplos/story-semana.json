@@ -1,0 +1,8 @@
+[
+ {"nome":"segunda","tipo":"story","dia":"Segunda-feira","frase":"Semana nova, obra andando!","fotos":[{"arquivo":"../cenas/madeirito-cafe.jpg","tamanho":"1210px auto","posicao":"-90px -440px"}]},
+ {"nome":"terca","tipo":"story","dia":"Terça-feira","frase":"Caibro, ripa e linha pra sua obra.","fotos":[{"arquivo":"../cenas/estoque.jpg","posicao":"75% 100%"}]},
+ {"nome":"quarta","tipo":"story","dia":"Quarta-feira","frase":"Precisa de entrega? Fale conosco.","fotos":[{"arquivo":"../cenas/caminhao.jpg","posicao":"50% 50%"}]},
+ {"nome":"quinta","tipo":"story","dia":"Quinta-feira","frase":"Telhado firme começa na madeira.","fotos":[{"arquivo":"../cenas/telhado.jpg","posicao":"60% 50%"}]},
+ {"nome":"sexta","tipo":"story","dia":"Sexta-feira","frase":"Sextou com obra andando!","fotos":[{"arquivo":"../cenas/plaina-2.jpg","posicao":"35% 50%"}]},
+ {"nome":"sabado","tipo":"story","dia":"Sábado","frase":"Hoje abrimos das 7h30 às 12h.","fotos":[{"arquivo":"../cenas/fachada.jpg","posicao":"46% 60%"}]}
+]

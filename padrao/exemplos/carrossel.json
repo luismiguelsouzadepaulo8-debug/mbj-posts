@@ -1,0 +1,7 @@
+[
+ {"nome":"1-capa-duelo","tipo":"capa","titulo":["Bruta ou","plainada?"],"fotos":[{"arquivo":"../cenas/estoque-ripas.jpg","etiqueta":"Áspera"},{"arquivo":"../cenas/plaina-1.jpg","posicao":"58% 50%","etiqueta":"Lisa"}]},
+ {"nome":"2-bruta","tipo":"lamina","titulo":["Bruta:","áspera"],"apoio":["Sai da serra direto pra obra.","Boa pra parte escondida do telhado."],"fotos":[{"arquivo":"../cenas/estoque.jpg","posicao":"100% 100%"}]},
+ {"nome":"3-plainada","tipo":"lamina","titulo":["Plainada:","lisa"],"apoio":["Passa na plaina e fica lisinha.","Boa pra tudo que fica à vista."],"fotos":[{"arquivo":"../cenas/plaina-2.jpg","posicao":"40% 50%"}]},
+ {"nome":"4-resumo","tipo":"lamina","titulo":["Qual","levar?"],"apoio":["Tira um print e mostra","pra quem vai fazer a obra."],"colunas":["Bruta","Plainada"],"linhas":[["No toque","Áspera","Lisinha"],["Onde usar","Telhado com forro","Telhado à vista"],["Acabamento","Rústico","Pronta pra receber verniz"]]},
+ {"nome":"5-final","tipo":"lamina","ultima":true,"titulo":["Salva pra","obra"],"apoio":["WhatsApp (88) 99384-8093","Av. Senador José Ermírio de Moraes, 63"],"fotos":[{"arquivo":"../cenas/fachada.jpg","posicao":"45% 100%","tamanho":"1150px auto"}]}
+]

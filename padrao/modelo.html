@@ -1,0 +1,49 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>Modelo Creme melhorado</title>
+<style>
+@font-face{font-family:Anton;src:url(Anton-Regular.ttf)}
+@font-face{font-family:Mont;src:url(Montserrat.ttf);font-weight:100 900}
+*{margin:0;box-sizing:border-box}
+.p{position:relative;overflow:hidden;width:1080px;background:#F4F0E5;color:#2B211B;font-family:Mont}
+.p>*,.janela>*{position:absolute}
+.t{left:72px;font-family:Anton;text-transform:uppercase;line-height:1.16;white-space:nowrap}
+.t span{display:inline-block}
+.verde{color:#1C6031}.marrom{color:#7A3D1E}
+.sub{left:72px;font-weight:600;font-size:42px;line-height:1.32;white-space:nowrap}
+.foto{background-size:cover;background-repeat:no-repeat}
+.faixa{left:0;right:0;bottom:0;height:96px;background:#1E4027;color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 72px;font-weight:600;font-size:32px}
+.etq{display:inline-block;font-family:Anton;font-size:64px;line-height:1;padding:16px 34px 20px;border-radius:16px;color:#fff;text-transform:uppercase;white-space:nowrap;box-shadow:0 6px 20px rgba(0,0,0,.35)}
+</style><body><script>
+const COR={verde:'#1C6031',marrom:'#7A3D1E'};
+const SETA='<svg width="70" height="28" viewBox="0 0 64 24" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12H60M50 3l10 9-10 9"/></svg>';
+const logo=(y,w)=>`<img src="logo.png" style="right:72px;top:${y}px;width:${w}px">`;
+const faixa=f=>`<div class="faixa">${f==='lisa'?'':`<span>@madeireirabomjesus</span>${f==='fim'?'<span>Sobral - CE</span>':SETA}`}</div>`;
+// janela com o topo em forma de telhado: y0 = ponta do telhado, y1 = fim da imagem
+const janela=(y0,y1,dentro,fundo)=>{const c='clip-path:polygon(0 64px,50% 0,100% 64px,100% 100%,0 100%)',h=y1-y0;
+  return `<div style="left:0;width:1080px;top:${y0}px;height:${h}px;background:${COR.verde};${c}"></div><div class="janela" style="left:0;width:1080px;top:${y0+18}px;height:${h-18}px;background:${fundo||'#1A0D06'};${c}">${dentro}</div>`};
+const foto=(f,est)=>`<div class="foto" style="${est};background-image:url('${f.arquivo}');background-position:${f.posicao||'50% 50%'};background-size:${f.tamanho||'cover'}"></div>`;
+const imagens=d=>{const f=d.fotos;if(f.length===1)return foto(f[0],'inset:0');
+  return f.map((x,i)=>foto(x,`${i?'right':'left'}:0;top:0;bottom:0;width:536px`)+(x.etiqueta?`<div style="${i?'right':'left'}:0;width:536px;bottom:56px;text-align:center"><span class="etq" style="background:${COR[x.cor||(i?'verde':'marrom')]}">${x.etiqueta}</span></div>`:'')).join('')+'<div style="left:536px;width:8px;top:0;bottom:0;background:#F4F0E5"></div>'};
+const tabela=d=>{let h=[0,1].map(i=>`<div style="left:${i?576:72}px;top:104px"><span class="etq" style="background:${COR[i?'verde':'marrom']}">${d.colunas[i]}</span></div>`).join('');
+  d.linhas.forEach((l,i)=>{const y=246+i*186;h+=`<div style="left:72px;width:936px;top:${y}px;border-top:4px solid #D9CFB8"></div><div style="left:72px;top:${y+22}px;font-weight:800;font-size:28px;letter-spacing:2px;text-transform:uppercase;color:#76664F">${l[0]}</div>`+[1,2].map(k=>`<div class="${k===1?'marrom':'verde'}" style="left:${k===1?72:576}px;width:440px;top:${y+66}px;font-weight:700;font-size:40px;line-height:1.22">${l[k]}</div>`).join('')});return h};
+const titulo2=(d,top,max)=>`<div class="t" data-max="${max}" style="top:${top}px"><div><span class="verde" data-larg="680">${d.titulo[0]}</span></div><div><span class="marrom" data-larg="936">${d.titulo[1]}</span></div></div>`;
+const TIPOS={
+  // capa: 1 foto (pergunta) ou 2 fotos com etiqueta (duelo; antes e depois)
+  capa:d=>[1350,titulo2(d,44,150)+logo(64,230)+janela(404,1254,imagens(d))+faixa()],
+  lamina:d=>[1350,`<div class="t" data-max="112" style="top:58px"><span data-larg="684"><span class="verde">${d.titulo[0]}</span> <span class="marrom">${d.titulo[1]}</span></span></div>${logo(64,230)}<div class="sub" style="top:226px"><span data-cabe="936">${d.apoio.join('<br>')}</span></div>${d.linhas?janela(404,1254,tabela(d),'#FBF8F0'):janela(404,1254,imagens(d))}${faixa(d.ultima?'fim':'')}`],
+  story:d=>[1920,`<div class="t verde" data-max="190" style="top:232px"><span data-larg="650">${d.titulo||'Bom dia!'}</span></div>${logo(270,250)}<div class="sub marrom" style="top:472px;font-size:48px;font-weight:800">${d.dia}</div><div class="sub" style="top:540px;font-size:48px"><span data-cabe="936">${d.frase}</span></div>${janela(660,1824,imagens(d))}${faixa('lisa')}`],
+  final_reel:d=>[1920,titulo2(d,236,150)+logo(262,250)+janela(660,1824,imagens(d))+faixa('lisa')],
+};
+async function montar(d){const [h,c]=TIPOS[d.tipo](d);document.body.innerHTML=`<div class="p" style="height:${h}px">${c}</div>`;
+  await Promise.all([document.fonts.load('40px Anton'),document.fonts.load('600 40px Mont'),document.fonts.load('800 40px Mont')]);
+  const avisos=[];
+  // o título diminui até caber ao lado da logo; no final do reel cada linha tem o seu tamanho
+  document.querySelectorAll('.t').forEach(t=>{const max=+t.dataset.max,ls=[...t.querySelectorAll('[data-larg]')];t.style.fontSize=max+'px';
+    const fs=ls.map(l=>Math.min(max,Math.floor(max*l.dataset.larg/l.getBoundingClientRect().width)));
+    if(d.tipo==='final_reel')ls.forEach((l,i)=>{l.parentElement.style.fontSize=fs[i]+'px'});else t.style.fontSize=Math.min(...fs)+'px';
+    if(Math.min(...fs)<max*.68)avisos.push('título longo demais: encurte')});
+  document.querySelectorAll('[data-cabe]').forEach(s=>{if(s.getBoundingClientRect().width>+s.dataset.cabe)avisos.push('texto de apoio passa da margem: encurte ou quebre a linha')});
+  if(d.apoio&&d.apoio.length>2)avisos.push('texto de apoio com mais de 2 linhas');
+  await Promise.all([...document.images].map(i=>i.decode()));
+  await Promise.all([...document.querySelectorAll('.foto')].map(async e=>{const i=new Image();i.src=e.style.backgroundImage.slice(5,-2);try{await i.decode()}catch{avisos.push('foto não abriu: '+i.src)}}));
+  return {h,avisos}}
+</script></body></html>
