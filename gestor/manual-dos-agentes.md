@@ -2,7 +2,7 @@
 
 Mantido pelo agente gestor. Vale para TODOS os agentes (carrossel, reel, comentários, story), junto com o guia da semana.
 O guia da semana diz O QUE postar e QUANDO. Este manual diz COMO o Luis quer que seja feito. Se os dois brigarem, vale o guia da semana.
-Última revisão: 23/12/2026.
+Última revisão: 24/12/2026.
 
 ## 1. Critérios do Luis (pedidos e críticas dele — não mudar sem ele pedir)
 Fluxo
@@ -12,12 +12,20 @@ Fluxo
 - Ele quer que o agente se vire sozinho para achar imagens, sem pedir fotos a ele.
 
 Visual (carrossel)
-- Padrão: fundo bege-creme, logo original no topo, títulos grossos condensados verde-escuro com destaque marrom, fotos realistas, faixa verde no rodapé com @madeireirabomjesus.
+- Padrão CONFIRMADO pelo Luis em 24/12/2026: o visual dos posts já publicados. Não inventar layout novo. Referência para abrir e imitar: v/2026-12-18b/lamina1.jpg a lamina6.jpg neste repositório.
+- Medidas do carrossel (1080 x 1350):
+  - Fundo creme #F4F0E5. Logo original no centro do topo, com uns 260 px de largura, a 28 px da borda.
+  - Título centralizado em Anton, maiúsculas, em 2 linhas: a de cima verde #1C6031, a de baixo marrom #7A3D1E. Letras com uns 90 px de altura, começando em y = 170. Título comprido: encurte, para não encostar nas bordas.
+  - Uma frase de apoio centralizada, até 2 linhas, em Montserrat, marrom-escuro.
+  - Foto de borda a borda na metade de baixo (de y = 550 até a faixa), com o topo esfumado no creme. Nada de foto estreita ou emoldurada.
+  - Faixa verde #1E4027 no rodapé, 80 px: @madeireirabomjesus à esquerda e "Arraste para o lado →" à direita (sem essa frase na última lâmina). Número da lâmina pequeno (01/06) acima da faixa, à direita.
+  - Capa: etiqueta marrom arredondada sobre a foto, como "Arraste e veja".
+  - Última lâmina: foto da loja, caixa verde "PEÇA SEU ORÇAMENTO / Chama no direct ou pelo link da bio" e o pedido de salvar o post na frase de apoio.
+- Exceção: carrossel especial fora do creme (como o do Madeirito estilo GTA, de 28/11, o de maior alcance entre os carrosséis) só quando o guia da semana pedir.
 - Logo SEM fundo/cartão branco atrás (vale para imagem e vídeo).
 - Nada de Canva nem modelo pronto (ele acha amador). As lâminas são desenhadas pelo próprio agente.
 - Fotos: da web, de banco gratuito com uso comercial (Pexels, Unsplash), SEMPRE brasileiras. Pessoas com cara de gente comum (pedreiro, carpinteiro simples), nunca modelo ou equipamento muito profissional.
 - Ele não gostou das fotos de produto do site nas lâminas. Do site, só a logo e a foto da loja.
-- Último slide: foto da loja.
 - Nunca repetir imagem já usada em post anterior.
 - O modelo "limpo" (estilo anúncio) é só para os posts fixados; posts normais seguem o padrão acima.
 
@@ -29,6 +37,15 @@ Reels
 - Narração com a voz "Madeirito" do ElevenLabs.
 - Sem música (ele coloca depois no Instagram).
 - Reel NÃO leva a faixa verde do rodapé.
+- Visual confirmado pelo Luis em 24/12/2026: cena na tela toda; texto em Anton, maiúsculas, branco com contorno preto grosso e uma palavra em amarelo, centralizado no alto, dentro da zona segura. Etiquetas pequenas coloridas para apontar peças ou datas. Final: a cena escurecida e desfocada, com a logo, @madeireirabomjesus, um pedido só e o Madeirito oficial. Referência: v/2026-12-19/telhado.mp4.
+
+Story de bom dia (artes em v/bomdia)
+- Visual confirmado pelo Luis em 24/12/2026: fundo creme, logo e "BOM DIA!" verde no centro, etiqueta verde com o dia, frase curta, foto de cantos arredondados e faixa verde com "MADEIRA DE QUALIDADE É AQUI!" e o @. Arte nova segue esse desenho.
+
+Madeirito (vale para toda peça)
+- Usar SEMPRE a arte oficial do site, sem redesenhar: https://madeireirabomjesussobral.com.br/img/lz/ (zap.webp, aponta.webp, acena1.webp, fala.webp, madeira.webp, pedido.webp e outras). Fundo transparente, 720 px.
+- IA não refaz nem altera o personagem. O Luis achou "mal feito" o que saiu de IA (mão sem almofadas, logo colada).
+- Antes de mostrar, compare ampliado, lado a lado com a arte oficial: rosto, juba, patas, avental, logo e ferramentas.
 
 Texto
 - "Plainada", nunca "aparelhada".
