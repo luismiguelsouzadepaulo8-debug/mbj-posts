@@ -1,0 +1,53 @@
+# Fotos já usadas nos posts
+
+Registro lido pelos agentes de carrossel e reel ANTES de escolher fotos, e atualizado a cada post publicado.
+
+Como usar
+- Foto que está aqui não entra em post novo, mesmo com outro corte ou outra cor. Exceção: logo, Madeirito oficial e a foto da loja na última lâmina do carrossel.
+- Compare pelo código da foto (Pexels ou Unsplash) e também olhando as lâminas em v/DATA/. Onde o código está como "não anotado", só a comparação visual vale.
+- A leitura do Instagram pelo Windsor só devolve a CAPA de cada carrossel. As lâminas de dentro só existem aqui, em v/DATA/. Por isso, nada é publicado sem salvar a cópia aqui.
+- Ao publicar: uma linha por foto, no mesmo commit das lâminas (ou do vídeo). Post novo entra em cima.
+- No clone parcial (sparse), use `git add --sparse`, senão a pasta nova de v/ fica fora do commit.
+
+Formato: `lâmina | origem e código | o que aparece`
+
+## 24/12/2026, carrossel "O que trocar primeiro em 2027?" (v/2026-12-24/)
+- 1 | Pexels 33832110 | casa branca, porta amarela e janelas verdes, Ouro Preto
+- 2 | Pexels 19365734 | porta azul-escura em arco, parede branca
+- 3 | Pexels 18062763 | janelas de vidro com moldura verde, casa antiga, Biguaçu
+- 4 | Pexels 28542158 | porta de madeira com vidro e grade, vista de dentro, cabideiro
+- 5 | Pexels 28542188 | varanda com telhado de madeira, parede vermelha e banco
+- 6 | site da loja, img/fachada.webp | fachada da loja
+
+## 23/12/2026, carrossel "Porta sob medida: meça o vão em 3 passos" (v/2026-12-23/prancha.jpg, as 6 lâminas juntas)
+- 1 | Unsplash photo-1609094881197-bd578a85feee | porta marrom, parede branca, roseiras e caixa de correio preta
+- 2 | Unsplash photo-1615974679600-665fb9468c4f | mãos medindo chapa clara com trena e lápis
+- 3 | Unsplash photo-1595844730289-b248c919d6f9 | braço com trena amarela em tábuas, lâmpada desfocada
+- 4 | Unsplash photo-1787422660734-f52c9ea768c7 | trabalhador segurando nível vermelho em pé
+- 5 | Unsplash photo-1659930087003-2d64e33181f7 | mãos riscando ripa com lápis, serragem
+- 6 | site da loja, img/fachada.webp | fachada da loja
+
+## 23/12/2026, reel "Madeira ou alumínio: qual porta dura mais?"
+- fontes não anotadas. O vídeo pode ser aberto pelo Windsor (media_url).
+
+## 22/12/2026, carrossel "3 perguntas antes de comprar madeira" (sem cópia aqui)
+- 1 | código não anotado | beiral de telhado visto de baixo, madeira escura e telha colonial, céu azul
+- 2 a 5 | LÂMINAS NÃO RECUPERADAS: não dá para conferir
+
+## 21/12/2026, carrossel "5 erros que estragam seu telhado" (v/2026-12-22/)
+- códigos não anotados. Olhe as lâminas. 1 telhas laranja; 2 estaca podre no mato; 3 telhado de caibros por baixo; 4 telha com musgo; 5 prego em madeira velha; 6 pilhas de madeira; 7 fachada da loja
+
+## 19/12/2026, reel "10 anos em 10 segundos" (v/2026-12-19/telhado.mp4)
+- animação 3D, sem foto de banco
+
+## 18/12/2026, carrossel "Seu telhado daqui a 10 anos" (v/2026-12-18b/)
+- códigos não anotados. Olhe as lâminas. 1 casinha branca no sertão; 2 telhado com beiral branco; 3 telhados antigos; 4 madeira comida por cupim; 5 telhado escuro por dentro com claraboia; 6 fachada da loja
+
+## 18/12/2026, material "É maçaranduba de verdade?" (v/2026-12-18/; não aparece entre os posts do perfil em 24/12)
+- códigos não anotados. Olhe as lâminas. 1 homem entre tábuas em pé; 2 textura vermelha; 3 homem carregando toras no ombro; 4 martelo em tábuas; 5 tábuas empilhadas; 6 fachada da loja
+
+## Carrosséis mais antigos, só com a capa conhecida (lâminas de dentro não recuperadas)
+- 04/12 "Mista ou maçaranduba?" | telhados de telha laranja, vistos de cima
+- 01/12 "5 sinais que a madeira do seu telhado tá ruim" | tesouras de telhado claras contra céu azul
+- 28/11 "Nova missão" (Madeirito estilo GTA) | arte, não é foto de banco
+- 27/11 "Qual madeira usar na sua obra?" | estoque de madeira da loja; a lâmina de muiracatiara usou foto de francoissiebert, Flickr

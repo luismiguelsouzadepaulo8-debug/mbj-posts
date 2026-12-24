@@ -26,7 +26,7 @@ Visual (carrossel)
 - Nada de Canva nem modelo pronto (ele acha amador). As lâminas são desenhadas pelo próprio agente.
 - Fotos: da web, de banco gratuito com uso comercial (Pexels, Unsplash), SEMPRE brasileiras. Pessoas com cara de gente comum (pedreiro, carpinteiro simples), nunca modelo ou equipamento muito profissional.
 - Ele não gostou das fotos de produto do site nas lâminas. Do site, só a logo e a foto da loja.
-- Nunca repetir imagem já usada em post anterior.
+- Nunca repetir imagem já usada em post anterior. Confira em gestor/fotos-usadas.md e nas lâminas de v/ antes de escolher, e registre lá as fotos de cada post publicado, junto com a cópia das lâminas ou do vídeo.
 - O modelo "limpo" (estilo anúncio) é só para os posts fixados; posts normais seguem o padrão acima.
 
 Reels
