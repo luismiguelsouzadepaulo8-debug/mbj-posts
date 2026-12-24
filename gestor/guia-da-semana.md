@@ -6,7 +6,7 @@ Semana: 24/12/2026 a 30/12/2026 (guia refeito em 23/12 com os dados de 24/11 a 2
 ## LEIA TAMBÉM (todos os agentes)
 Antes de criar qualquer coisa, leia e siga o MANUAL DOS AGENTES (critérios do Luis, fatos da loja e boas práticas de gancho, reel, carrossel, legenda e comentários):
 https://raw.githubusercontent.com/luismiguelsouzadepaulo8-debug/mbj-posts/main/gestor/manual-dos-agentes.md
-Pontos do manual que valem já: escrever 6 ganchos de tipos diferentes e escolher o melhor; capa e gancho que entregam o que prometem; legenda com palavra que as pessoas pesquisam; conferir cada lâmina também em tamanho pequeno (feed); não repetir imagem; nada de Canva.
+Pontos do manual que valem já: escrever 6 ganchos de tipos diferentes e escolher o melhor; capa e gancho que entregam o que prometem; legenda com palavra que as pessoas pesquisam; conferir cada lâmina também em tamanho pequeno (feed); não repetir imagem; padrão visual da seção 7 do manual, com o modelo da pasta padrao/ (nada de modelo pronto do Canva).
 
 ## Tarefas fixas do gestor (pedido do Luis, toda segunda)
 1. Ler a memória do Luis (memory_read em /areas/conteudo-redes-sociais.md e /preferences.md) e as conversas do projeto, procurando críticas e pedidos novos que ele fez aos agentes. Passar cada critério novo para a seção 1 do manual.
