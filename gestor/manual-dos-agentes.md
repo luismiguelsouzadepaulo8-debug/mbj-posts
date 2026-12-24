@@ -2,7 +2,7 @@
 
 Mantido pelo agente gestor. Vale para TODOS os agentes (carrossel, reel, comentários, story), junto com o guia da semana.
 O guia da semana diz O QUE postar e QUANDO. Este manual diz COMO o Luis quer que seja feito. Se os dois brigarem, vale o guia da semana.
-Última revisão: 23/12/2026 (padrão visual "Creme melhorado", aprovado pelo Luis).
+Última revisão: 23/12/2026.
 
 ## 1. Critérios do Luis (pedidos e críticas dele — não mudar sem ele pedir)
 Fluxo
@@ -12,9 +12,9 @@ Fluxo
 - Ele quer que o agente se vire sozinho para achar imagens, sem pedir fotos a ele.
 
 Visual (carrossel)
-- Padrão "Creme melhorado", aprovado pelo Luis em 23/12/2026: ver a seção 7. Monte as lâminas com o modelo da pasta padrao/ deste repositório, sem redesenhar.
+- Padrão: fundo bege-creme, logo original no topo, títulos grossos condensados verde-escuro com destaque marrom, fotos realistas, faixa verde no rodapé com @madeireirabomjesus.
 - Logo SEM fundo/cartão branco atrás (vale para imagem e vídeo).
-- Nada de modelo pronto do Canva (ele acha amador). Desde 23/12/2026 o Canva pode ser usado SÓ para gerar cenas com IA (Madeirito e reel), dentro da cota do plano. Nunca gastar crédito pago sem o Luis aprovar.
+- Nada de Canva nem modelo pronto (ele acha amador). As lâminas são desenhadas pelo próprio agente.
 - Fotos: da web, de banco gratuito com uso comercial (Pexels, Unsplash), SEMPRE brasileiras. Pessoas com cara de gente comum (pedreiro, carpinteiro simples), nunca modelo ou equipamento muito profissional.
 - Ele não gostou das fotos de produto do site nas lâminas. Do site, só a logo e a foto da loja.
 - Último slide: foto da loja.
@@ -28,7 +28,7 @@ Reels
 - Susto com prejuízo concreto pode. Meme só de vez em quando.
 - Narração com a voz "Madeirito" do ElevenLabs.
 - Sem música (ele coloca depois no Instagram).
-- Reel NÃO leva a faixa verde do rodapé nas cenas. Ela só aparece no final creme (seção 7).
+- Reel NÃO leva a faixa verde do rodapé.
 
 Texto
 - "Plainada", nunca "aparelhada".
@@ -101,7 +101,7 @@ Reel: segurar até o fim
 - Uma ideia só por reel. Duas ideias são dois reels.
 - A imagem muda a cada frase, ou no máximo a cada 2 a 4 segundos.
 - Tem que dar para entender sem som, só com o texto da tela.
-- Zona segura em 1080 x 1920: texto entre y = 230 e y = 1440. Na metade de baixo (y maior que 960), deixar livres os 230 px da direita, onde ficam os botões.
+- Zona segura em 1080 x 1920: texto entre y = 230 e y = 1440, deixando livres os 230 px da direita.
 - A última frase repete uma palavra do gancho, para emendar no começo.
 
 Fazer a pessoa mandar para alguém
@@ -121,29 +121,3 @@ Não repetir fórmula
 Honestidade
 - Nunca inventar número, cliente, teste ou resultado. Exagero que engana derruba o alcance e a confiança.
 - Imagem, vídeo ou voz de IA que pareça real precisa do rótulo de IA do Instagram; sem ele o post pode deixar de ser recomendado. Avisar o Luis para marcar ao aprovar.
-
-## 7. Padrão visual "Creme melhorado" (aprovado pelo Luis em 23/12/2026)
-Vale para carrossel, story e reel. Modelo pronto para usar: pasta padrao/ (leia padrao/LEIA-ME.md). Não mude cores, letras nem posições; troque só textos e fotos.
-
-Base
-- Cores: fundo creme #F4F0E5 · verde #1C6031 (título, 1ª parte, e linha do telhado) · marrom #7A3D1E (título, 2ª parte) · faixa #1E4027 · texto #2B211B.
-- Letras: Anton em maiúsculas nos títulos, Montserrat nos textos.
-- Logo original no alto à direita, sem cartão branco atrás.
-- A imagem ocupa cerca de 60% da peça, de lado a lado, dentro do recorte em forma de telhado com linha verde. Sem névoa na borda e sem foto estreita no meio.
-- Fotos reais, nítidas e com cara de Brasil. Madeirito só em cena completa, com luz e chão do lugar, nunca recortado e colado.
-- Em cena de IA com o Madeirito, a logo do avental sai borrada: cubra sempre com a logo original.
-
-Carrossel (1080 x 1350)
-- Três tipos de capa, em rodízio: duelo (2 fotos), pergunta (1 foto), antes e depois (2 fotos com etiqueta). O título é sempre pergunta ou duelo em até 6 palavras. Antes e depois é ilustração: não dizer que é a mesma peça nem inventar resultado.
-- Capa sem texto de apoio. Nas outras lâminas: título de 1 linha e apoio de até 2 linhas curtas.
-- Penúltima lâmina: resumo para salvar (tabela). Última: foto da loja, WhatsApp e endereço.
-
-Story de bom dia (1080 x 1920)
-- "Bom dia!", dia da semana e uma frase de 1 linha. Nada importante nos 250 px do topo nem do fim.
-- Dia comum com foto real. Madeirito às segundas e em data especial.
-- Artes em v/bomdia-creme/, trocadas a cada 4 semanas.
-
-Reel (1080 x 1920)
-- Cenas na tela toda, sem fundo creme. Texto Anton de cerca de 128 px, branco com contorno escuro e uma palavra em amarelo #FFC928, centralizado, a partir de y = 250.
-- Etiquetas de 58 px: vermelha #C62828 para o errado, verde #1C7A35 para o certo.
-- Últimos 2 segundos: final creme (tipo "final_reel" do modelo), com a logo e um pedido só.
