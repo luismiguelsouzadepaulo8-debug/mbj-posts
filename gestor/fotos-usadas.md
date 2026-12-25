@@ -11,6 +11,9 @@ Como usar
 
 Formato: `lâmina | origem e código | o que aparece`
 
+## 25/12/2026, reel "Seu telhado aguenta o Papai Noel?" (v/2026-12-25-natal/reel.mp4)
+- animação 3D feita em código, sem foto de banco. No final, fachada da loja (foto do site) desfocada ao fundo. https://www.instagram.com/reel/DhYDKyFpSG1/
+
 ## 24/12/2026, carrossel "O que trocar primeiro em 2027?" (v/2026-12-24/)
 - 1 | Pexels 33832110 | casa branca, porta amarela e janelas verdes, Ouro Preto
 - 2 | Pexels 19365734 | porta azul-escura em arco, parede branca
