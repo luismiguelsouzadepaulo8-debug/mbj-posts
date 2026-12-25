@@ -34,10 +34,10 @@ https://raw.githubusercontent.com/luismiguelsouzadepaulo8-debug/mbj-posts/main/g
 - Carrossel: 11h30 de domingo a sexta · 9h no sábado
 - Reel: 18h30
 - Motivo: os 4 melhores reels saíram às 8h41, 9h44, 17h41 e 20h31, então o horário não explica o alcance. O 11h30 do carrossel só teve um teste, na véspera de Natal; fica igual para dar para comparar.
-- Loja FECHADA até 27/12; reabre segunda, 28/12, às 7h30. Todo domingo a loja está fechada. Horário de 31/12, 01/01 e 02/01: aguardando o Luis; até lá, só WhatsApp, sem dizer se abre.
+- Loja FECHADA até 27/12; reabre segunda, 28/12, às 7h30. Todo domingo a loja está fechada. Em 31/12, 01/01 e 02/01 os posts saem normalmente, com a loja aberta ou fechada (Luis, 25/12). Como o horário desses dias não foi informado, não dizer que a loja abre nem que fecha: chamar só para o WhatsApp.
 
 ## Regras deste período
-- Carrossel TODOS os dias, inclusive domingo. Reel seg, qua e sex, mais os do feriadão (26 e 27/12).
+- Carrossel TODOS os dias, inclusive domingo e feriado: loja fechada não é motivo para pular post (Luis, 25/12). Reel seg, qua e sex, mais os do feriadão (26 e 27/12).
 - Dia de reel tem os dois posts, em horários separados e com assuntos diferentes. Já está assim na lista: não troque os temas de dia.
 - Tema da lista que já saiu, ou que não rende um bom post: use uma reserva. Post ruim não vai: valem as 2 tentativas dos critérios.
 - Em dia fechado (domingo, feriado, 25 a 27/12): nada de "venha hoje" ou "te esperamos"; chamar para o WhatsApp sem prometer resposta na hora.
