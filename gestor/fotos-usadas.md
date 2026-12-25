@@ -11,6 +11,13 @@ Como usar
 
 Formato: `lâmina | origem e código | o que aparece`
 
+## 25/12/2026, carrossel "Natal: vovó subiu segurando onde?" (v/2026-12-25-carrossel-natal/)
+- 1 | Pexels 35361419 | escada de mármore com corrimão de madeira e vidro, Salvador
+- 2 | Pexels 13871334 | corredor externo de pousada, guarda-corpo de madeira, araucária (Matheus Bertelli, brasileiro; página sem o local)
+- 3 | Pexels 13871321 | varanda com deck e guarda-corpo de madeira, árvores (Matheus Bertelli, brasileiro; página sem o local)
+- 4 | Pexels 18688774 | árvore de Natal com bolas vermelhas, São Paulo
+- 5 | site da loja, img/fachada.webp | fachada da loja
+
 ## 25/12/2026, reel "Seu telhado aguenta o Papai Noel?" (v/2026-12-25-natal/reel.mp4)
 - animação 3D feita em código, sem foto de banco. No final, fachada da loja (foto do site) desfocada ao fundo. https://www.instagram.com/reel/DhYDKyFpSG1/
 
