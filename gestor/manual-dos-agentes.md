@@ -2,7 +2,7 @@
 
 Mantido pelo agente gestor. Vale para TODOS os agentes (carrossel, reel, comentários, story), junto com o guia da semana.
 O guia da semana diz O QUE postar e QUANDO. Este manual diz COMO o Luis quer que seja feito. Se os dois brigarem, vale o guia da semana.
-Última revisão: 24/12/2026.
+Última revisão: 25/12/2026.
 
 ## 1. Critérios do Luis (pedidos e críticas dele — não mudar sem ele pedir)
 Fluxo
@@ -32,6 +32,7 @@ Visual (carrossel)
 Reels
 - Até 15 segundos, informativos, com gancho forte (os reels com vídeos reais do TikTok não viralizaram, então ele voltou para o reel informativo).
 - Formato livre: o que vale é a chance de alcançar gente ("não necessariamente precisa ser em 3D, eu quero mesmo é que viralize", 23/12/2026). Escolha o que melhor entrega o gancho: animação 3D, vídeo ou fotos reais com movimento, ou texto animado. Explique a escolha em uma linha ao apresentar o reel.
+- Opção nova, a pedido do Luis (25/12/2026: gostou do estilo de um vídeo que o Claude fez e pediu para passar à equipe): imagens da loja com câmera em movimento, efeitos sonoros e cenas marcadas pela narração. Bom para duelo, número e passo a passo. O código pronto e o passo a passo estão em gestor/oficina-video/ (leia LEIA.md antes). É mais um formato: não troca o visual confirmado em 24/12/2026.
 - Varie o formato entre os reels, para comparar o alcance. Referência de 3D: v/2026-12-19/telhado.mp4 neste repositório.
 - Susto com prejuízo concreto pode. Meme só de vez em quando.
 - Narração com a voz "Madeirito" do ElevenLabs.
@@ -70,6 +71,10 @@ Reel (até 15 s)
 - Texto grande na tela desde o primeiro quadro, com a palavra-chave do assunto (ex.: "caibro de maçaranduba").
 - Fim que emenda no começo (loop) ajuda a pessoa a assistir de novo.
 - Vídeo e fotos em boa resolução; nunca vídeo com marca d'água de outro app.
+- A imagem segue a voz: cada cena, etiqueta ou número entra na palavra que fala dele. O ElevenLabs devolve o segundo de cada palavra.
+- A câmera se mexe devagar o tempo todo; o texto principal fica parado.
+- Olhe uma prancha de quadros de teste antes de renderizar o vídeo inteiro, inclusive o quadro 0.
+- Ouça o vídeo pronto inteiro: efeito forte em cima de uma palavra faz ela sumir.
 
 Carrossel
 - A capa é o gancho: até 6 palavras, pergunta ou duelo. Nada de "Confira", "Saiba", "Dicas".
