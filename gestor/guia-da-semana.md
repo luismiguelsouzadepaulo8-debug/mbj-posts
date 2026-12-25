@@ -30,14 +30,14 @@ https://raw.githubusercontent.com/luismiguelsouzadepaulo8-debug/mbj-posts/main/g
 - Capa de lista ou de aula nos carrosséis. O mesmo assunto em reel e carrossel na mesma semana.
 
 ## Horários de postagem (horário de Sobral)
-- SÓ EM 25/12: reel da goteira às 12h (o Luis preferiu meio-dia) e carrossel às 18h30, para os dois não saírem juntos. Se a goteira atrasar, ela sai quando o Luis aprovar; o carrossel continua às 18h30.
+- 25/12: reel às 12h e carrossel às 18h30.
 - Carrossel: 11h30 de domingo a sexta · 9h no sábado
-- Reel: 18h30
+- Reel: 18h30 · SÓ em 26, 27 e 28/12: 12h (sugerido, aguarda ok do Luis)
 - Motivo: os 4 melhores reels saíram às 8h41, 9h44, 17h41 e 20h31, então o horário não explica o alcance. O 11h30 do carrossel só teve um teste, na véspera de Natal; fica igual para dar para comparar.
 - Loja FECHADA até 27/12; reabre segunda, 28/12, às 7h30. Todo domingo a loja está fechada. Em 31/12, 01/01 e 02/01 os posts saem normalmente, com a loja aberta ou fechada (Luis, 25/12). Como o horário desses dias não foi informado, não dizer que a loja abre nem que fecha: chamar só para o WhatsApp.
 
 ## Regras deste período
-- Carrossel TODOS os dias, inclusive domingo e feriado: loja fechada não é motivo para pular post (Luis, 25/12). Reel seg, qua e sex, mais os do feriadão (26 e 27/12).
+- Carrossel TODOS os dias, inclusive domingo e feriado: loja fechada não é motivo para pular post (Luis, 25/12). Reel seg, qua e sex, mais 26, 27 e 29/12.
 - Dia de reel tem os dois posts, em horários separados e com assuntos diferentes. Já está assim na lista: não troque os temas de dia.
 - Tema da lista que já saiu, ou que não rende um bom post: use uma reserva. Post ruim não vai: valem as 2 tentativas dos critérios.
 - Em dia fechado (domingo, feriado, 25 a 27/12): nada de "venha hoje" ou "te esperamos"; chamar para o WhatsApp sem prometer resposta na hora.
@@ -52,10 +52,11 @@ https://raw.githubusercontent.com/luismiguelsouzadepaulo8-debug/mbj-posts/main/g
 - Fixas: Av. Senador José Ermírio de Moraes, 63 · nunca preço · a loja não instala nem mede · não vende calha, rufo, cimento, areia · maçaranduba cortada de 2,5 m a 8 m · sem números de dimensionamento estrutural.
 
 ## Reels (COM DATA MARCADA)
-- SEX 25/12, 12h: "Telha nova, goteira velha?". FEITO EM OUTRA CONVERSA. O agente de reel não faz este. Se não ficar pronto na sexta, vai para sábado ou domingo, e o gestor avisa.
-- SÁB 26/12, 18h30: FEITO EM OUTRA CONVERSA. O agente de reel não faz este.
-- DOM 27/12, 18h30: "10 cm jogaram essa peça fora". O AGENTE DE REEL CRIA ESTE NA SEXTA, 25/12, e apresenta para domingo. Prejuízo com número: a peça é cortada, sobe para o lugar e não alcança o outro apoio; a falha aparece grande antes de 3 s. Volta a fita: mede de novo, corta uma vez, encaixa certo. Final: "Você mede 1 ou 2 vezes?" Narração de no máximo 300 caracteres, uma tomada. Não sugerir emendar a peça, não dizer que a loja mede, sem bitola, vão nem peso; os 10 cm são só o erro do corte. Sem Natal e sem Papai Noel.
-- SEG 28/12: "Essa madeira estragou antes da obra começar". Prejuízo. Tábua no sol e no chão entorta; a mesma, na sombra, apoiada e ventilada, continua reta. Final: "A sua está no sol ou na sombra?"
+- SEX 25/12, 12h: reel de Natal do Papai Noel. PUBLICADO. Conta como o meme da quinzena.
+- SÁB 26/12, 12h (sugerido): "Foi a rede ou a madeira?". AGUARDA OK do Luis. FEITO EM OUTRA CONVERSA: o agente de reel não faz este.
+- DOM 27/12, 12h (sugerido): "10 cm jogaram essa peça fora". AGUARDA OK do Luis. Criado na sexta, 25/12: não fazer outro. Prejuízo com número: a peça é cortada, sobe para o lugar e não alcança o outro apoio; a falha aparece grande antes de 3 s. Volta a fita: mede de novo, corta uma vez, encaixa certo. Final: "Você mede 1 ou 2 vezes?" Narração de no máximo 300 caracteres, uma tomada. Não sugerir emendar a peça, não dizer que a loja mede, sem bitola, vão nem peso; os 10 cm são só o erro do corte. Sem Natal e sem Papai Noel.
+- SEG 28/12, 12h (sugerido): "Telha nova, goteira velha?". AGUARDA OK do Luis. FEITO EM OUTRA CONVERSA: o agente de reel não faz este.
+- TER 29/12, 18h30: "Essa madeira estragou antes da obra começar". O AGENTE DE REEL CRIA ESTE NA SEGUNDA, 28/12, e apresenta para terça. Prejuízo. Tábua no sol e no chão entorta; a mesma, na sombra, apoiada e ventilada, continua reta. Final: "A sua está no sol ou na sombra?"
 - QUA 30/12: "Essa tábua é a mesma?". Antes e depois: a tábua bruta, áspera e escura, passa pela plaina e sai lisa, com o veio aparecendo. Corte rápido, a mudança antes de 3 s. Final: "Bruta ou plainada?" (este tema entrou no lugar da goteira).
 - SEX 01/01: "Mesmo quintal, 3 da tarde: antes e depois". Quintal no sol ganha caramanchão de maçaranduba. Final: "Seu quintal: sol ou sombra?" Não dizer que a loja monta.
 - SEG 04/01: "Tire 1 peça. Qual derruba o telhado?". Some a ripa, depois o caibro, depois a linha; na linha, tudo desce. Final: "Você ia de ripa, caibro ou linha?" Sem medida nem peso.
@@ -67,8 +68,8 @@ https://raw.githubusercontent.com/luismiguelsouzadepaulo8-debug/mbj-posts/main/g
 - SEX 25/12, ÀS 18h30: "Plainada onde ninguém vê?". Bruta x plainada: na peça escondida a bruta resolve; na peça à vista a plainada faz diferença. Sem falar em dinheiro nem desvalorizar a plainada. Lista para salvar.
 - SÁB 26/12, 9h: "Barro ou PVC: qual pesa menos?". Telha colonial de Russas x telha PVC: peso, encaixe e aparência. Não afirmar qual esquenta menos.
 - DOM 27/12: "Sobra de ripa: lixo ou horta?". Ideias simples para o que sobrou da obra (horta, prateleira, banco). Lista para salvar.
-- SEG 28/12: "Ripa, caibro ou linha: qual é?". Quem é quem no telhado, uma peça por lâmina e o que cada uma segura. Resumo para mostrar ao vendedor.
-- TER 29/12: "Janela de abrir ou de correr?". Espaço, vento e limpeza. A loja faz janela de madeira sob medida, mas não mede nem instala.
+- SEG 28/12: "Janela de abrir ou de correr?". Espaço, vento e limpeza. A loja faz janela de madeira sob medida, mas não mede nem instala.
+- TER 29/12: "Ripa, caibro ou linha: qual é?". Quem é quem no telhado, uma peça por lâmina e o que cada uma segura. Resumo para mostrar ao vendedor.
 - QUA 30/12: "Nó na madeira: aceita ou recusa?". Nó firme x nó solto, e onde ele pesa mais. Peça estrutural: quem decide é o profissional.
 - QUI 31/12: "Qual obra sai em 2027?". Planejar sem susto: projeto, profissional, medidas, lista e onde guardar. Não repetir "O que trocar primeiro em 2027?", de 24/12.
 - SEX 01/01: "Pinus: dentro ou fora de casa?". Onde vai bem e o que muda no sol e na água.
