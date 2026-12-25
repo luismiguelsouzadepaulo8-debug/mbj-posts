@@ -30,7 +30,7 @@ https://raw.githubusercontent.com/luismiguelsouzadepaulo8-debug/mbj-posts/main/g
 - Capa de lista ou de aula nos carrosséis. O mesmo assunto em reel e carrossel na mesma semana.
 
 ## Horários de postagem (horário de Sobral)
-- SÓ HOJE, 25/12: reel da goteira às 12h e carrossel às 18h30 (pedido do Luis).
+- SÓ EM 25/12: reel da goteira às 12h (o Luis preferiu meio-dia) e carrossel às 18h30, para os dois não saírem juntos. Se a goteira atrasar, ela sai quando o Luis aprovar; o carrossel continua às 18h30.
 - Carrossel: 11h30 de domingo a sexta · 9h no sábado
 - Reel: 18h30
 - Motivo: os 4 melhores reels saíram às 8h41, 9h44, 17h41 e 20h31, então o horário não explica o alcance. O 11h30 do carrossel só teve um teste, na véspera de Natal; fica igual para dar para comparar.
@@ -64,7 +64,7 @@ https://raw.githubusercontent.com/luismiguelsouzadepaulo8-debug/mbj-posts/main/g
 - Reserva: "Essa cerca caiu. Por onde começou?" (o pé enterrado, na linha do chão).
 
 ## Carrosséis (COM DATA MARCADA, todos os dias)
-- SEX 25/12, SÓ HOJE ÀS 18h30: "Plainada onde ninguém vê?". Bruta x plainada: na peça escondida a bruta resolve; na peça à vista a plainada faz diferença. Sem falar em dinheiro nem desvalorizar a plainada. Lista para salvar.
+- SEX 25/12, ÀS 18h30: "Plainada onde ninguém vê?". Bruta x plainada: na peça escondida a bruta resolve; na peça à vista a plainada faz diferença. Sem falar em dinheiro nem desvalorizar a plainada. Lista para salvar.
 - SÁB 26/12, 9h: "Barro ou PVC: qual pesa menos?". Telha colonial de Russas x telha PVC: peso, encaixe e aparência. Não afirmar qual esquenta menos.
 - DOM 27/12: "Sobra de ripa: lixo ou horta?". Ideias simples para o que sobrou da obra (horta, prateleira, banco). Lista para salvar.
 - SEG 28/12: "Ripa, caibro ou linha: qual é?". Quem é quem no telhado, uma peça por lâmina e o que cada uma segura. Resumo para mostrar ao vendedor.
