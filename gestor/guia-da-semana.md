@@ -31,7 +31,7 @@ https://raw.githubusercontent.com/luismiguelsouzadepaulo8-debug/mbj-posts/main/g
 
 ## Horários de postagem (horário de Sobral)
 - 25/12: reel às 12h e carrossel às 18h30.
-- Carrossel: 11h30 de domingo a sexta · 9h no sábado
+- Carrossel: 11h30 de domingo a sexta · 9h no sábado · SÓ em 26, 27 e 28/12: 18h30, porque o reel sai às 12h
 - Reel: 18h30 · SÓ em 26, 27 e 28/12: 12h (sugerido, aguarda ok do Luis)
 - Motivo: os 4 melhores reels saíram às 8h41, 9h44, 17h41 e 20h31, então o horário não explica o alcance. O 11h30 do carrossel só teve um teste, na véspera de Natal; fica igual para dar para comparar.
 - Loja FECHADA até 27/12; reabre segunda, 28/12, às 7h30. Todo domingo a loja está fechada. Em 31/12, 01/01 e 02/01 os posts saem normalmente, com a loja aberta ou fechada (Luis, 25/12). Como o horário desses dias não foi informado, não dizer que a loja abre nem que fecha: chamar só para o WhatsApp.
@@ -66,9 +66,9 @@ https://raw.githubusercontent.com/luismiguelsouzadepaulo8-debug/mbj-posts/main/g
 
 ## Carrosséis (COM DATA MARCADA, todos os dias)
 - SEX 25/12, ÀS 18h30: "Plainada onde ninguém vê?". Bruta x plainada: na peça escondida a bruta resolve; na peça à vista a plainada faz diferença. Sem falar em dinheiro nem desvalorizar a plainada. Lista para salvar.
-- SÁB 26/12, 9h: "Barro ou PVC: qual pesa menos?". Telha colonial de Russas x telha PVC: peso, encaixe e aparência. Não afirmar qual esquenta menos.
-- DOM 27/12: "Sobra de ripa: lixo ou horta?". Ideias simples para o que sobrou da obra (horta, prateleira, banco). Lista para salvar.
-- SEG 28/12: "Janela de abrir ou de correr?". Espaço, vento e limpeza. A loja faz janela de madeira sob medida, mas não mede nem instala.
+- SÁB 26/12, ÀS 18h30: "Barro ou PVC: qual pesa menos?". Telha colonial de Russas x telha PVC: peso, encaixe e aparência. Não afirmar qual esquenta menos.
+- DOM 27/12, ÀS 18h30: "Sobra de ripa: lixo ou horta?". Ideias simples para o que sobrou da obra (horta, prateleira, banco). Lista para salvar.
+- SEG 28/12, ÀS 18h30: "Janela de abrir ou de correr?". Espaço, vento e limpeza. A loja faz janela de madeira sob medida, mas não mede nem instala.
 - TER 29/12: "Ripa, caibro ou linha: qual é?". Quem é quem no telhado, uma peça por lâmina e o que cada uma segura. Resumo para mostrar ao vendedor.
 - QUA 30/12: "Nó na madeira: aceita ou recusa?". Nó firme x nó solto, e onde ele pesa mais. Peça estrutural: quem decide é o profissional.
 - QUI 31/12: "Qual obra sai em 2027?". Planejar sem susto: projeto, profissional, medidas, lista e onde guardar. Não repetir "O que trocar primeiro em 2027?", de 24/12.
