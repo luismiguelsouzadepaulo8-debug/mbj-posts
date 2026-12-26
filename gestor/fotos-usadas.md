@@ -19,6 +19,9 @@ Formato: `lâmina | origem e código | o que aparece`
 - 5 | Pexels 31038107 | vista de Ouro Preto do alto, igreja e telhados
 - 6 | site da loja, img/fachada.webp | fachada da loja
 
+## 26/12/2026, reel "Foi a rede ou a madeira?" (v/2026-12-26-rede/reel.mp4)
+- animação 3D feita em código, sem foto de banco.
+
 ## 25/12/2026, carrossel "Natal: vovó subiu segurando onde?" (v/2026-12-25-carrossel-natal/) https://www.instagram.com/p/DhYivGCDBBp/
 - 1 | Pexels 35361419 | escada de mármore com corrimão de madeira e vidro, Salvador
 - 2 | Pexels 13871334 | corredor externo de pousada, guarda-corpo de madeira, araucária (Matheus Bertelli, brasileiro; página sem o local)
