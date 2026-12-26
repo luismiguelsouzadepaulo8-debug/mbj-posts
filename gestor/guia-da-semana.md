@@ -23,6 +23,7 @@ https://raw.githubusercontent.com/luismiguelsouzadepaulo8-debug/mbj-posts/main/g
 - Os 4 reels com mais alcance (1.103 a 1.282) abrem com número, prejuízo, duelo ou antes e depois, e têm de 12 a 19 s.
 - Pulos: abaixo de 50%, mediana de 1.510 visualizações; de 50% para cima, 301.
 - Os 4 são animação 3D, mas há 3D também entre os fracos: o que decide é o gancho.
+- Abrir com o acidente já acontecendo e pergunta com dois culpados: "Foi a rede ou a madeira?" (26/12) teve 28,4% de pulos e 1.642 visualizações em 2 h.
 
 ## O que não funcionou
 - Começar pela loja: "Da árvore pro seu telhado" (69% de pulos) e "Como sua casa fica de pé?" (70%).
@@ -48,7 +49,7 @@ https://raw.githubusercontent.com/luismiguelsouzadepaulo8-debug/mbj-posts/main/g
 - Comparação justa: mesma medida, mesma condição. Nada de "nunca", "sempre" ou número sem fonte. Fato técnico que não der para confirmar em fonte segura fica de fora.
 - NÃO usar até 18/01: mista x maçaranduba e cupim. Porta: não usar até 23/01.
 - Chuva: a previsão para janeiro a março é de calor e possível falta de chuva no Ceará. NÃO dizer "a chuva vem aí". Preferir calor, sol e sombra.
-- Reel até 15 s. Única exceção: o da goteira, que é teste. Não alongar outro antes do resultado, 7 dias depois de publicado.
+- Reel até 15 s. Exceções, como teste: o da goteira e o "Tirou 1 parede" (29/12, 40 s). Não alongar outro antes do resultado, 7 dias depois de publicado.
 - Fixas: Av. Senador José Ermírio de Moraes, 63 · nunca preço · a loja não instala nem mede · não vende calha, rufo, cimento, areia · maçaranduba cortada de 2,5 m a 8 m · sem números de dimensionamento estrutural.
 
 ## Reels (COM DATA MARCADA)
@@ -56,10 +57,10 @@ https://raw.githubusercontent.com/luismiguelsouzadepaulo8-debug/mbj-posts/main/g
 - SÁB 26/12, 12h (sugerido): "Foi a rede ou a madeira?". AGUARDA OK do Luis. FEITO EM OUTRA CONVERSA: o agente de reel não faz este.
 - DOM 27/12, 12h (sugerido): "10 cm jogaram essa peça fora". AGUARDA OK do Luis. Criado na sexta, 25/12: não fazer outro. Prejuízo com número: a peça é cortada, sobe para o lugar e não alcança o outro apoio; a falha aparece grande antes de 3 s. Volta a fita: mede de novo, corta uma vez, encaixa certo. Final: "Você mede 1 ou 2 vezes?" Narração de no máximo 300 caracteres, uma tomada. Não sugerir emendar a peça, não dizer que a loja mede, sem bitola, vão nem peso; os 10 cm são só o erro do corte. Sem Natal e sem Papai Noel.
 - SEG 28/12, 12h (sugerido): "Telha nova, goteira velha?". AGUARDA OK do Luis. FEITO EM OUTRA CONVERSA: o agente de reel não faz este.
-- TER 29/12, 18h30: "Essa madeira estragou antes da obra começar". O AGENTE DE REEL CRIA ESTE NA SEGUNDA, 28/12, e apresenta para terça. Prejuízo. Tábua no sol e no chão entorta; a mesma, na sombra, apoiada e ventilada, continua reta. Final: "A sua está no sol ou na sombra?"
+- TER 29/12, 18h30: "Tirou 1 parede. O telhado desceu.". APROVADO pelo Luis em 26/12. FEITO EM OUTRA CONVERSA, que também publica: o agente de reel não faz este.
 - QUA 30/12: "Essa tábua é a mesma?". Antes e depois: a tábua bruta, áspera e escura, passa pela plaina e sai lisa, com o veio aparecendo. Corte rápido, a mudança antes de 3 s. Final: "Bruta ou plainada?" (este tema entrou no lugar da goteira).
 - SEX 01/01: "Mesmo quintal, 3 da tarde: antes e depois". Quintal no sol ganha caramanchão de maçaranduba. Final: "Seu quintal: sol ou sombra?" Não dizer que a loja monta.
-- SEG 04/01: "Tire 1 peça. Qual derruba o telhado?". Some a ripa, depois o caibro, depois a linha; na linha, tudo desce. Final: "Você ia de ripa, caibro ou linha?" Sem medida nem peso.
+- SEG 04/01: "Essa madeira estragou antes da obra começar". O AGENTE DE REEL CRIA ESTE NA PRÓPRIA SEGUNDA, 04/01, e não em 28/12. Prejuízo. Tábua no sol e no chão entorta; a mesma, na sombra, apoiada e ventilada, continua reta. Final: "A sua está no sol ou na sombra?"
 - QUA 06/01: "Um prego errado rachou a ripa inteira". Prego grosso abre a ripa; o ripal não. Final: "Já rachou ripa na sua obra?"
 - SEX 08/01: "Maçaranduba ou pinus: qual boia?". SÓ com teste real gravado na loja. Sem o vídeo até 07/01, usar a reserva.
 - Reserva: "Essa cerca caiu. Por onde começou?" (o pé enterrado, na linha do chão).
