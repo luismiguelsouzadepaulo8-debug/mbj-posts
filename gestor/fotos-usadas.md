@@ -11,6 +11,14 @@ Como usar
 
 Formato: `lâmina | origem e código | o que aparece`
 
+## 26/12/2026, carrossel "Barro ou PVC: qual pesa menos?" (v/2026-12-26/)
+- 1 | Pexels 29949907 | telhado de barro visto de cima com a cidade ao fundo, Espírito Santo
+- 2 | Pexels 21207200 | dois trabalhadores na obra, um com tijolos no ombro, São Paulo
+- 3 | Pexels 35586640 | casa com varanda, telhado de barro e coqueiros, São Sebastião (SP)
+- 4 | Pexels 29794800 | casarões coloridos com telhado de barro, Ouro Preto
+- 5 | Pexels 31038107 | vista de Ouro Preto do alto, igreja e telhados
+- 6 | site da loja, img/fachada.webp | fachada da loja
+
 ## 25/12/2026, carrossel "Natal: vovó subiu segurando onde?" (v/2026-12-25-carrossel-natal/) https://www.instagram.com/p/DhYivGCDBBp/
 - 1 | Pexels 35361419 | escada de mármore com corrimão de madeira e vidro, Salvador
 - 2 | Pexels 13871334 | corredor externo de pousada, guarda-corpo de madeira, araucária (Matheus Bertelli, brasileiro; página sem o local)
