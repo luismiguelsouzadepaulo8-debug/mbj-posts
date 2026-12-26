@@ -70,14 +70,14 @@ https://raw.githubusercontent.com/luismiguelsouzadepaulo8-debug/mbj-posts/main/g
 - SÁB 26/12, ÀS 18h30: "Barro ou PVC: qual pesa menos?". Telha colonial de Russas x telha PVC: peso, encaixe e aparência. Não afirmar qual esquenta menos.
 - DOM 27/12, ÀS 18h30: "Sobra de ripa: lixo ou horta?". Ideias simples para o que sobrou da obra (horta, prateleira, banco). Lista para salvar.
 - SEG 28/12, ÀS 18h30: "Janela de abrir ou de correr?". Espaço, vento e limpeza. A loja faz janela de madeira sob medida, mas não mede nem instala.
-- TER 29/12: "Ripa, caibro ou linha: qual é?". Quem é quem no telhado, uma peça por lâmina e o que cada uma segura. Resumo para mostrar ao vendedor.
-- QUA 30/12: "Nó na madeira: aceita ou recusa?". Nó firme x nó solto, e onde ele pesa mais. Peça estrutural: quem decide é o profissional.
-- QUI 31/12: "Qual obra sai em 2027?". Planejar sem susto: projeto, profissional, medidas, lista e onde guardar. Não repetir "O que trocar primeiro em 2027?", de 24/12.
+- TER 29/12: "Nó na madeira: aceita ou recusa?". Nó firme x nó solto, e onde ele pesa mais. Peça estrutural: quem decide é o profissional.
+- QUA 30/12: "Ripa, caibro ou linha: qual é?". Quem é quem no telhado, uma peça por lâmina e o que cada uma segura. Resumo para mostrar ao vendedor.
+- QUI 31/12: "Vai guardar madeira? Onde?". Sombra, apoio, ar passando e cobertura. Lista de conferir.
 - SEX 01/01: "Pinus: dentro ou fora de casa?". Onde vai bem e o que muda no sol e na água.
 - SÁB 02/01: "Ripal, caibral ou linhal: qual usar?". O prego certo para cada peça.
 - DOM 03/01: "Cerca de madeira: onde apodrece primeiro?". Na linha do chão, onde junta umidade. O que olhar em cada mourão.
 - SEG 04/01: "Madeirite ou pinus na fôrma?". Acabamento, reaproveitamento e montagem.
-- TER 05/01: "Vai guardar madeira? Onde?". Sombra, apoio, ar passando e cobertura. Lista de conferir.
+- TER 05/01: "Qual obra sai em 2027?". Planejar sem susto: projeto, profissional, medidas, lista e onde guardar. Não repetir "O que trocar primeiro em 2027?", de 24/12.
 - QUA 06/01: "Caramanchão: sol ou sombra no quintal?". Onde colocar, para que lado o sol bate, o que conversar com o carpinteiro.
 - QUI 07/01: "Esse caibro está torto ou reto?". Olhar a peça pela ponta, o que recusar na entrega, lista de conferir.
 - SEX 08/01: "Madeira velha: reaproveita ou descarta?". O que olhar na peça. Em telhado e estrutura, só com avaliação de profissional.
