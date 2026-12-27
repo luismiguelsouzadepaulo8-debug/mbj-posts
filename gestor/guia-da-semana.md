@@ -72,16 +72,16 @@ https://raw.githubusercontent.com/luismiguelsouzadepaulo8-debug/mbj-posts/main/g
 - DOM 27/12, ÀS 18h30: "Sobra de ripa: lixo ou horta?". Ideias simples para o que sobrou da obra (horta, prateleira, banco). Lista para salvar.
 - SEG 28/12, ÀS 18h30: "Janela de abrir ou de correr?". Espaço, vento e limpeza. A loja faz janela de madeira sob medida, mas não mede nem instala.
 - TER 29/12: "Nó na madeira: aceita ou recusa?". Nó firme x nó solto, e onde ele pesa mais. Peça estrutural: quem decide é o profissional.
-- QUA 30/12: "Ripa, caibro ou linha: qual é?". Quem é quem no telhado, uma peça por lâmina e o que cada uma segura. Resumo para mostrar ao vendedor.
+- QUA 30/12: "Qual dessas é a ripa?". DESAFIO: a capa mostra ripa, caibro e linha numerados, sem dizer qual é qual; a resposta vem na lâmina 2. Depois, o que cada peça segura e um resumo para mostrar ao vendedor. Não entregar a resposta na capa nem na legenda.
 - QUI 31/12: "Vai guardar madeira? Onde?". Sombra, apoio, ar passando e cobertura. Lista de conferir.
 - SEX 01/01: "Pinus: dentro ou fora de casa?". Onde vai bem e o que muda no sol e na água.
 - SÁB 02/01: "Ripal, caibral ou linhal: qual usar?". O prego certo para cada peça.
 - DOM 03/01: "Cerca de madeira: onde apodrece primeiro?". Na linha do chão, onde junta umidade. O que olhar em cada mourão.
 - SEG 04/01: "Madeirite ou pinus na fôrma?". Acabamento, reaproveitamento e montagem.
 - TER 05/01: "Qual obra sai em 2027?". Planejar sem susto: projeto, profissional, medidas, lista e onde guardar. Não repetir "O que trocar primeiro em 2027?", de 24/12.
-- QUA 06/01: "Caramanchão: sol ou sombra no quintal?". Onde colocar, para que lado o sol bate, o que conversar com o carpinteiro.
+- QUA 06/01: "Qual sombra cabe no seu quintal?". Quatro modelos de caramanchão numerados, um por lâmina, e o pedido "comente o número". Só modelos feitos com madeira que a loja vende. Não dizer que a loja monta: quem monta é o carpinteiro.
 - QUI 07/01: "Esse caibro está torto ou reto?". Olhar a peça pela ponta, o que recusar na entrega, lista de conferir.
-- SEX 08/01: "Madeira velha: reaproveita ou descarta?". O que olhar na peça. Em telhado e estrutura, só com avaliação de profissional.
+- SEX 08/01: "Madeira velha: reaproveita ou descarta?". O que olhar na peça. Em telhado e estrutura, só com avaliação de profissional. Vira antes e depois SÓ com fotos reais do Luis ou da loja, recebidas até 07/01. Sem elas, fica o tema como está; nunca usar foto de banco nem de IA como antes e depois.
 - SÁB 09/01: "Precisa de 2,7 m: compra quanto?". A loja corta maçaranduba de meio em meio metro, de 2,5 m a 8 m; pedir 3 m e saber onde usar a sobra.
 - DOM 10/01: "Telha colonial: capa ou bica?". As duas posições da telha de barro e o que cada uma faz com a água. Sem tutorial de instalação.
 - Reservas: "Rachou na ponta: perdeu a peça?" · "Tapume: madeirite ou tábua?" (não na semana de 04/01).
