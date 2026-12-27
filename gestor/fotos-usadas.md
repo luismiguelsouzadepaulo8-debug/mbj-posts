@@ -11,7 +11,7 @@ Como usar
 
 Formato: `lâmina | origem e código | o que aparece`
 
-## 27/12/2026, carrossel "Sobrou ripa na sua obra?" (v/2026-12-27-carrossel/)
+## 27/12/2026, carrossel "Sobrou ripa na sua obra?" (v/2026-12-27-carrossel/) https://www.instagram.com/p/Dhd7Vl0iIKL/
 - 1 | Pexels 30619301 | mãos plantando alface, Paragominas (PA)
 - 2 | Pexels 29721702 | senhor montando caminhão de madeira na calçada, série de Tarumirim (MG)
 - 3 | Pexels 30619292 | mudas sendo regadas em viveiro, Brasil
