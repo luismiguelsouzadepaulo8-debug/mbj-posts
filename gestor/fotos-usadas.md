@@ -11,6 +11,42 @@ Como usar
 
 Formato: `lâmina | origem e código | o que aparece`
 
+## 03/01/2027, carrossel "Sua cerca apodrece onde?" (v/2027-01-03-carrossel/) PRONTO, a programar
+- 1 | Pexels 7899709 | mourões com arame e estrada de terra vermelha (local não conferido)
+- 2 | Pexels 9192250 | cerca e estrada de terra (Maurício Mascaro; página sem o local)
+- 3 | Pexels 30620636 | mourão no capim seco (local não conferido)
+- 4 | Pexels 17171777 | curral ao pôr do sol, Brasil
+- 5 | Pexels 41231991 | sítio em Pernambuco
+- 6 | site da loja, img/fachada.webp | fachada da loja
+
+## 02/01/2027, carrossel "Precisa de 2,7 m: compra quanto?" (v/2027-01-02-carrossel/) PRONTO, a programar
+- 1 | Pexels 5973903 | mãos medindo peça com trena (local não conferido)
+- 2 | Pexels 12142000 | pilha de peças numeradas (local não conferido)
+- 3 | Pexels 8820184 | mão com luva e serra de corte (local não conferido)
+- 4 | Pexels 37162561 | tábuas brutas empilhadas (local não conferido)
+- 5 | Pexels 37162560 | oficina com tábuas (local não conferido)
+- 6 | site da loja, img/fachada.webp | fachada da loja
+
+## 01/01/2027, carrossel "Pinus: dentro ou fora de casa?" (v/2027-01-01-carrossel/) PRONTO, a programar
+- 1 | Pexels 30708776 | quarto de chalé de madeira, série de Santa Teresa (ES)
+- 2 | Pexels 39741633 | portão de ripas com cabras (local não conferido)
+- 3 | Pexels 12513479 | quarto com forro e paredes de madeira clara (local não conferido)
+- 4 | Pexels 34951010 | varanda com parede laranja e poltronas (local não conferido)
+- 5 | Pexels 30708775 | quarto de chalé de madeira, série de Santa Teresa (ES)
+- 6 | site da loja, img/fachada.webp | fachada da loja
+
+## 31/12/2026, carrossel "Qual obra sai em 2027?" (v/2026-12-31-carrossel/) PRONTO, a programar
+- 1 | Pexels 34640157 | obra com paredes de tijolo e escoras (página sem o local; autor com perfil em português)
+- 2 | Pexels 10201486 | vão de janela em parede antiga de tijolo (local não conferido)
+- 3 | Pexels 6790060 | mãos riscando madeira com régua (local não conferido)
+- 4 | Pexels 17419794 | trena e luvas laranja sobre madeira escura (local não conferido)
+- 5 | Pexels 29278167 | canto de parede de tijolo (local não conferido)
+- 6 | site da loja, img/fachada.webp | fachada da loja
+
+## 30/12/2026, carrossel "Qual dessas é a ripa?" (v/2026-12-30-carrossel/) PRONTO, a programar
+- 1 a 5 | imagem 3D feita em código (telhado com ripa, caibro e linha), sem foto de banco
+- 6 | site da loja, img/fachada.webp | fachada da loja
+
 ## 29/12/2026, carrossel "Nó na madeira: aceita ou recusa?" (v/2026-12-29-carrossel/) PRONTO, a programar
 - 1 | Pexels 129733 | textura de madeira com nó
 - 2 | Pexels 31717384 | tábuas cinzas com nós escuros
