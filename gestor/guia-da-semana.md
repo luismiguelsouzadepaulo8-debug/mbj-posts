@@ -73,8 +73,8 @@ https://raw.githubusercontent.com/luismiguelsouzadepaulo8-debug/mbj-posts/main/g
 - SEX 25/12, ÀS 18h30: "Plainada onde ninguém vê?". Bruta x plainada: na peça escondida a bruta resolve; na peça à vista a plainada faz diferença. Sem falar em dinheiro nem desvalorizar a plainada. Lista para salvar. NÃO PUBLICADO: pronto e guardado, não sai antes de 15/01 (mesmo assunto do reel de 31/12).
 - SÁB 26/12, ÀS 18h30: "Barro ou PVC: qual pesa menos?". Telha colonial de Russas x telha PVC: peso, encaixe e aparência. Não afirmar qual esquenta menos.
 - DOM 27/12, ÀS 18h30: "Sobra de ripa: lixo ou horta?". Ideias simples para o que sobrou da obra (horta, prateleira, banco). Lista para salvar.
-- SEG 28/12, ÀS 18h30: "Janela de abrir ou de correr?". Espaço, vento e limpeza. A loja faz janela de madeira sob medida, mas não mede nem instala.
-- TER 29/12: "Nó na madeira: aceita ou recusa?". Nó firme x nó solto, e onde ele pesa mais. Peça estrutural: quem decide é o profissional.
+- SEG 28/12, ÀS 18h30: [[JÁ PRONTO E APROVADO PELO GESTOR em v/2026-12-28-carrossel; o Luis autorizou esta marcação em 27/12: não criar outro; publicar este às 18h30]] "Janela de abrir ou de correr?". Espaço, vento e limpeza. A loja faz janela de madeira sob medida, mas não mede nem instala.
+- TER 29/12: [[JÁ PRONTO E APROVADO PELO GESTOR em v/2026-12-29-carrossel; o Luis autorizou esta marcação em 27/12: não criar outro; publicar este às 11h30]] "Nó na madeira: aceita ou recusa?". Nó firme x nó solto, e onde ele pesa mais. Peça estrutural: quem decide é o profissional.
 - QUA 30/12: "Qual dessas é a ripa?". DESAFIO: a capa mostra ripa, caibro e linha numerados, sem dizer qual é qual; a resposta vem na lâmina 2. Depois, o que cada peça segura e um resumo para mostrar ao vendedor. Não entregar a resposta na capa nem na legenda.
 - QUI 31/12: "Qual obra sai em 2027?". Planejar sem susto: projeto, profissional, medidas, lista e onde guardar. Não repetir "O que trocar primeiro em 2027?", de 24/12.
 - SEX 01/01: "Pinus: dentro ou fora de casa?". Onde vai bem e o que muda no sol e na água.
