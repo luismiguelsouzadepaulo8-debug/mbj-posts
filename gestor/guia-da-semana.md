@@ -32,7 +32,7 @@ https://raw.githubusercontent.com/luismiguelsouzadepaulo8-debug/mbj-posts/main/g
 
 ## Horários de postagem (horário de Sobral)
 - 25/12: reel às 12h e carrossel às 18h30.
-- Carrossel: 11h30 de domingo a sexta · 9h no sábado · SÓ em 26, 27 e 28/12: 18h30, porque o reel sai às 12h
+- Carrossel: 11h30 de domingo a sexta · 9h no sábado · SÓ em 26, 27 e 28/12 e no DOM 03/01: 18h30, porque o reel sai às 12h
 - Reel: 18h30 · SÓ em 26, 27 e 28/12, 02/01 e 03/01: 12h (sugerido, aguarda ok do Luis)
 - Motivo: os 4 melhores reels saíram às 8h41, 9h44, 17h41 e 20h31, então o horário não explica o alcance. O 11h30 do carrossel só teve um teste, na véspera de Natal; fica igual para dar para comparar.
 - Loja FECHADA até 27/12; reabre segunda, 28/12, às 7h30. Todo domingo a loja está fechada. Em 31/12, 01/01 e 02/01 os posts saem normalmente, com a loja aberta ou fechada (Luis, 25/12). Como o horário desses dias não foi informado, não dizer que a loja abre nem que fecha: chamar só para o WhatsApp.
@@ -64,28 +64,29 @@ https://raw.githubusercontent.com/luismiguelsouzadepaulo8-debug/mbj-posts/main/g
 - SÁB 02/01, 12h: saco de cimento, de 50 para 25 kg (uns 30 s, teste de reel longo). FEITO EM OUTRA CONVERSA: o agente de reel não faz este. AGUARDA OK do Luis; só aquela conversa publica.
 - DOM 03/01, 12h: "Essa madeira estragou antes da obra começar". Tábua no sol e no chão entorta; a mesma, na sombra, apoiada e ventilada, continua reta. Final: "A sua está no sol ou na sombra?". FEITO EM OUTRA CONVERSA: o agente de reel não faz este. AGUARDA OK do Luis; só aquela conversa publica.
 - SEG 04/01: "Um prego errado rachou a ripa inteira". O AGENTE DE REEL CRIA ESTE NA PRÓPRIA SEGUNDA, 04/01, e não em 28/12. Prego grosso abre a ripa; o ripal não. Final: "Já rachou ripa na sua obra?"
-- QUA 06/01 (PROVISÓRIO, o gestor confirma em 04/01): "Essa cerca caiu. Por onde começou?" (o pé enterrado, na linha do chão).
+- QUA 06/01: A DEFINIR pelo gestor em 04/01. Sem tema definido aqui, o agente de reel não cria post.
 - SEX 08/01: "Maçaranduba ou pinus: qual boia?". SÓ com teste real gravado na loja. Sem o vídeo até 07/01, usar a reserva.
+- Reserva, NÃO USAR ANTES DE 17/01: "Essa cerca caiu. Por onde começou?" (o pé enterrado, na linha do chão).
 - Reserva: "Mesmo quintal, 3 da tarde: antes e depois". Quintal no sol ganha caramanchão de maçaranduba. Final: "Seu quintal: sol ou sombra?" Não dizer que a loja monta. (era o de 01/01)
 
 ## Carrosséis (COM DATA MARCADA, todos os dias)
-- SEX 25/12, ÀS 18h30: "Plainada onde ninguém vê?". Bruta x plainada: na peça escondida a bruta resolve; na peça à vista a plainada faz diferença. Sem falar em dinheiro nem desvalorizar a plainada. Lista para salvar.
+- SEX 25/12, ÀS 18h30: "Plainada onde ninguém vê?". Bruta x plainada: na peça escondida a bruta resolve; na peça à vista a plainada faz diferença. Sem falar em dinheiro nem desvalorizar a plainada. Lista para salvar. NÃO PUBLICADO: pronto e guardado, não sai antes de 15/01 (mesmo assunto do reel de 31/12).
 - SÁB 26/12, ÀS 18h30: "Barro ou PVC: qual pesa menos?". Telha colonial de Russas x telha PVC: peso, encaixe e aparência. Não afirmar qual esquenta menos.
 - DOM 27/12, ÀS 18h30: "Sobra de ripa: lixo ou horta?". Ideias simples para o que sobrou da obra (horta, prateleira, banco). Lista para salvar.
 - SEG 28/12, ÀS 18h30: "Janela de abrir ou de correr?". Espaço, vento e limpeza. A loja faz janela de madeira sob medida, mas não mede nem instala.
 - TER 29/12: "Nó na madeira: aceita ou recusa?". Nó firme x nó solto, e onde ele pesa mais. Peça estrutural: quem decide é o profissional.
 - QUA 30/12: "Qual dessas é a ripa?". DESAFIO: a capa mostra ripa, caibro e linha numerados, sem dizer qual é qual; a resposta vem na lâmina 2. Depois, o que cada peça segura e um resumo para mostrar ao vendedor. Não entregar a resposta na capa nem na legenda.
-- QUI 31/12: "Vai guardar madeira? Onde?". Sombra, apoio, ar passando e cobertura. Lista de conferir.
+- QUI 31/12: "Qual obra sai em 2027?". Planejar sem susto: projeto, profissional, medidas, lista e onde guardar. Não repetir "O que trocar primeiro em 2027?", de 24/12.
 - SEX 01/01: "Pinus: dentro ou fora de casa?". Onde vai bem e o que muda no sol e na água.
-- SÁB 02/01: "Ripal, caibral ou linhal: qual usar?". O prego certo para cada peça.
-- DOM 03/01: "Cerca de madeira: onde apodrece primeiro?". Na linha do chão, onde junta umidade. O que olhar em cada mourão.
+- SÁB 02/01: "Precisa de 2,7 m: compra quanto?". A loja corta maçaranduba de meio em meio metro, de 2,5 m a 8 m; pedir 3 m e saber onde usar a sobra.
+- DOM 03/01, ÀS 18h30: "Cerca de madeira: onde apodrece primeiro?". Na linha do chão, onde junta umidade. O que olhar em cada mourão.
 - SEG 04/01: "Madeirite ou pinus na fôrma?". Acabamento, reaproveitamento e montagem.
-- TER 05/01: "Qual obra sai em 2027?". Planejar sem susto: projeto, profissional, medidas, lista e onde guardar. Não repetir "O que trocar primeiro em 2027?", de 24/12.
+- TER 05/01: "Esse caibro está torto ou reto?". Olhar a peça pela ponta, o que recusar na entrega, lista de conferir.
 - QUA 06/01: "Qual sombra cabe no seu quintal?". Quatro modelos de caramanchão numerados, um por lâmina, e o pedido "comente o número". Só modelos feitos com madeira que a loja vende. Não dizer que a loja monta: quem monta é o carpinteiro.
-- QUI 07/01: "Esse caibro está torto ou reto?". Olhar a peça pela ponta, o que recusar na entrega, lista de conferir.
+- QUI 07/01: "Telha colonial: capa ou bica?". As duas posições da telha de barro e o que cada uma faz com a água. Sem tutorial de instalação.
 - SEX 08/01: "Madeira velha: reaproveita ou descarta?". O que olhar na peça. Em telhado e estrutura, só com avaliação de profissional. Vira antes e depois SÓ com fotos reais do Luis ou da loja, recebidas até 07/01. Sem elas, fica o tema como está; nunca usar foto de banco nem de IA como antes e depois.
-- SÁB 09/01: "Precisa de 2,7 m: compra quanto?". A loja corta maçaranduba de meio em meio metro, de 2,5 m a 8 m; pedir 3 m e saber onde usar a sobra.
-- DOM 10/01: "Telha colonial: capa ou bica?". As duas posições da telha de barro e o que cada uma faz com a água. Sem tutorial de instalação.
+- SÁB 09/01: "Ripal, caibral ou linhal: qual usar?". O prego certo para cada peça.
+- DOM 10/01: "Vai guardar madeira? Onde?". Sombra, apoio, ar passando e cobertura. Lista de conferir.
 - Reservas: "Rachou na ponta: perdeu a peça?" · "Tapume: madeirite ou tábua?" (não na semana de 04/01).
 
 ## Vídeo real
