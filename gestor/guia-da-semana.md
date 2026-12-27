@@ -33,12 +33,12 @@ https://raw.githubusercontent.com/luismiguelsouzadepaulo8-debug/mbj-posts/main/g
 ## Horários de postagem (horário de Sobral)
 - 25/12: reel às 12h e carrossel às 18h30.
 - Carrossel: 11h30 de domingo a sexta · 9h no sábado · SÓ em 26, 27 e 28/12: 18h30, porque o reel sai às 12h
-- Reel: 18h30 · SÓ em 26, 27 e 28/12: 12h (sugerido, aguarda ok do Luis)
+- Reel: 18h30 · SÓ em 26, 27 e 28/12, 02/01 e 03/01: 12h (sugerido, aguarda ok do Luis)
 - Motivo: os 4 melhores reels saíram às 8h41, 9h44, 17h41 e 20h31, então o horário não explica o alcance. O 11h30 do carrossel só teve um teste, na véspera de Natal; fica igual para dar para comparar.
 - Loja FECHADA até 27/12; reabre segunda, 28/12, às 7h30. Todo domingo a loja está fechada. Em 31/12, 01/01 e 02/01 os posts saem normalmente, com a loja aberta ou fechada (Luis, 25/12). Como o horário desses dias não foi informado, não dizer que a loja abre nem que fecha: chamar só para o WhatsApp.
 
 ## Regras deste período
-- Carrossel TODOS os dias, inclusive domingo e feriado: loja fechada não é motivo para pular post (Luis, 25/12). Reel seg, qua e sex, mais 26, 27 e 29/12.
+- Carrossel TODOS os dias, inclusive domingo e feriado: loja fechada não é motivo para pular post (Luis, 25/12). Reel todos os dias até 03/01, a pedido do Luis em 27/12. Depois, seg, qua e sex, até o gestor rever em 04/01.
 - Dia de reel tem os dois posts, em horários separados e com assuntos diferentes. Já está assim na lista: não troque os temas de dia.
 - Tema da lista que já saiu, ou que não rende um bom post: use uma reserva. Post ruim não vai: valem as 2 tentativas dos critérios.
 - Em dia fechado (domingo, feriado, 25 a 27/12): nada de "venha hoje" ou "te esperamos"; chamar para o WhatsApp sem prometer resposta na hora.
@@ -49,7 +49,7 @@ https://raw.githubusercontent.com/luismiguelsouzadepaulo8-debug/mbj-posts/main/g
 - Comparação justa: mesma medida, mesma condição. Nada de "nunca", "sempre" ou número sem fonte. Fato técnico que não der para confirmar em fonte segura fica de fora.
 - NÃO usar até 18/01: mista x maçaranduba e cupim. Porta: não usar até 23/01. Exceção decidida pelo gestor em 27/12, só para o reel de SEX 01/01 ("2 cm fizeram essa porta raspar"); nenhum outro post de porta.
 - Chuva: a previsão para janeiro a março é de calor e possível falta de chuva no Ceará. NÃO dizer "a chuva vem aí". Preferir calor, sol e sombra.
-- Reel até 15 s. Exceções, como teste: o da goteira e o "Tirou 1 parede" (29/12, 40 s). Não alongar outro antes do resultado, 7 dias depois de publicado.
+- Reel até 15 s. Exceções, como teste: o da goteira, o "Tirou 1 parede" (29/12, 40 s) e o do saco de cimento (02/01, uns 30 s). Não alongar outro antes do resultado, 7 dias depois de publicado.
 - Fixas: Av. Senador José Ermírio de Moraes, 63 · nunca preço · a loja não instala nem mede · não vende calha, rufo, cimento, areia · maçaranduba cortada de 2,5 m a 8 m · sem números de dimensionamento estrutural.
 
 ## Reels (COM DATA MARCADA)
@@ -59,12 +59,13 @@ https://raw.githubusercontent.com/luismiguelsouzadepaulo8-debug/mbj-posts/main/g
 - SEG 28/12, 12h (sugerido): "Telha nova, goteira velha?". AGUARDA OK do Luis. FEITO EM OUTRA CONVERSA: o agente de reel não faz este.
 - TER 29/12, 18h30: "Tirou 1 parede. O telhado desceu.". APROVADO pelo Luis em 26/12. FEITO EM OUTRA CONVERSA, que também publica: o agente de reel não faz este.
 - QUA 30/12, 18h30: "Tem um cano no meio da tábua" (achar o ponto do furo riscando a própria peça; 3D, uns 18 s, pedido do Luis em 27/12). FEITO EM OUTRA CONVERSA: o agente de reel não faz este. AGUARDA OK do Luis; só aquela conversa publica.
+- QUI 31/12, 18h30: "Essa tábua é a mesma?". Antes e depois: a tábua bruta, áspera e escura, passa pela plaina e sai lisa, com o veio aparecendo. Final: "Bruta ou plainada?". FEITO EM OUTRA CONVERSA: o agente de reel não faz este. AGUARDA OK do Luis; só aquela conversa publica.
 - SEX 01/01, 18h30: "2 cm fizeram essa porta raspar" (série "Erros de poucos centímetros"). FEITO EM OUTRA CONVERSA: o agente de reel não faz este. AGUARDA OK do Luis; só aquela conversa publica.
-- SEG 04/01: "Essa madeira estragou antes da obra começar". O AGENTE DE REEL CRIA ESTE NA PRÓPRIA SEGUNDA, 04/01, e não em 28/12. Prejuízo. Tábua no sol e no chão entorta; a mesma, na sombra, apoiada e ventilada, continua reta. Final: "A sua está no sol ou na sombra?"
-- QUA 06/01: "Um prego errado rachou a ripa inteira". Prego grosso abre a ripa; o ripal não. Final: "Já rachou ripa na sua obra?"
+- SÁB 02/01, 12h: saco de cimento, de 50 para 25 kg (uns 30 s, teste de reel longo). FEITO EM OUTRA CONVERSA: o agente de reel não faz este. AGUARDA OK do Luis; só aquela conversa publica.
+- DOM 03/01, 12h: "Essa madeira estragou antes da obra começar". Tábua no sol e no chão entorta; a mesma, na sombra, apoiada e ventilada, continua reta. Final: "A sua está no sol ou na sombra?". FEITO EM OUTRA CONVERSA: o agente de reel não faz este. AGUARDA OK do Luis; só aquela conversa publica.
+- SEG 04/01: "Um prego errado rachou a ripa inteira". O AGENTE DE REEL CRIA ESTE NA PRÓPRIA SEGUNDA, 04/01, e não em 28/12. Prego grosso abre a ripa; o ripal não. Final: "Já rachou ripa na sua obra?"
+- QUA 06/01 (PROVISÓRIO, o gestor confirma em 04/01): "Essa cerca caiu. Por onde começou?" (o pé enterrado, na linha do chão).
 - SEX 08/01: "Maçaranduba ou pinus: qual boia?". SÓ com teste real gravado na loja. Sem o vídeo até 07/01, usar a reserva.
-- Reserva: "Essa cerca caiu. Por onde começou?" (o pé enterrado, na linha do chão).
-- Reserva: "Essa tábua é a mesma?". Antes e depois: a tábua bruta, áspera e escura, passa pela plaina e sai lisa, com o veio aparecendo. Corte rápido, a mudança antes de 3 s. Final: "Bruta ou plainada?". (era o de 30/12)
 - Reserva: "Mesmo quintal, 3 da tarde: antes e depois". Quintal no sol ganha caramanchão de maçaranduba. Final: "Seu quintal: sol ou sombra?" Não dizer que a loja monta. (era o de 01/01)
 
 ## Carrosséis (COM DATA MARCADA, todos os dias)
