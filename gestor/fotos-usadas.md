@@ -11,6 +11,22 @@ Como usar
 
 Formato: `lâmina | origem e código | o que aparece`
 
+## 29/12/2026, carrossel "Nó na madeira: aceita ou recusa?" (v/2026-12-29-carrossel/) PRONTO, a programar
+- 1 | Pexels 129733 | textura de madeira com nó
+- 2 | Pexels 31717384 | tábuas cinzas com nós escuros
+- 3 | Pexels 4710227 | tábuas claras com nós, vista de perto
+- 4 | Pexels 4457372 | peças de madeira avermelhada, vista de baixo
+- 5 | Pexels 164005 | tábuas em pé com nós
+- 6 | site da loja, img/fachada.webp | fachada da loja
+
+## 28/12/2026, carrossel "Janela de abrir ou de correr?" (v/2026-12-28-carrossel/) PRONTO, a programar
+- 1 | Pexels 18062758 | casa colonial branca e azul, Sabará (MG)
+- 2 | Pexels 40735587 | detalhe de janela de madeira aberta (página sem o local)
+- 3 | Pexels 17991949 | detalhe de janela de madeira vista de dentro (página sem o local)
+- 4 | Pexels 16357638 | casarão branco com janelas ocre, Tiradentes (MG)
+- 5 | Pexels 26570959 | rua de pedra com casarões, cidade histórica brasileira
+- 6 | site da loja, img/fachada.webp | fachada da loja
+
 ## 27/12/2026, carrossel "Sobrou ripa na sua obra?" (v/2026-12-27-carrossel/) https://www.instagram.com/p/Dhd7Vl0iIKL/
 - 1 | Pexels 30619301 | mãos plantando alface, Paragominas (PA)
 - 2 | Pexels 29721702 | senhor montando caminhão de madeira na calçada, série de Tarumirim (MG)
