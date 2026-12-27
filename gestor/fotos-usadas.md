@@ -11,6 +11,14 @@ Como usar
 
 Formato: `lâmina | origem e código | o que aparece`
 
+## 27/12/2026, carrossel "Sobrou ripa na sua obra?" (v/2026-12-27-carrossel/)
+- 1 | Pexels 30619301 | mãos plantando alface, Paragominas (PA)
+- 2 | Pexels 29721702 | senhor montando caminhão de madeira na calçada, série de Tarumirim (MG)
+- 3 | Pexels 30619292 | mudas sendo regadas em viveiro, Brasil
+- 4 | Pexels 16229110 | mulher de chapéu de palha regando plantas (Jonathan Borba, brasileiro; página sem o local)
+- 5 | Pexels 30504188 | mudas em viveiro, Paragominas (PA)
+- 6 | site da loja, img/fachada.webp | fachada da loja
+
 ## 29/12/2026, reel "Tirou 1 parede. O telhado desceu." (v/2026-12-29-parede/reel.mp4)
 - animação 3D feita em código, sem foto de banco. No final, logo da loja. Agendado para 18h30 de Sobral
 
