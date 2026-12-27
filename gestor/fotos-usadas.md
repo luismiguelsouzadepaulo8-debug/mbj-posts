@@ -15,7 +15,7 @@ Formato: `lâmina | origem e código | o que aparece`
 - animação 3D feita em código, sem foto de banco. No final, logo da loja. Agendado para 18h30 de Sobral
 
 ## 27/12/2026, reel "10 cm jogaram essa peça fora" (v/2026-12-27/reel-10cm.mp4)
-- animação 3D feita em código, sem foto de banco. No final, Madeirito oficial (img/lz/fala.webp) e logo da loja. Agendado para 12h de Sobral
+- animação 3D feita em código, sem foto de banco. No final, Madeirito oficial (img/lz/fala.webp) e logo da loja. https://www.instagram.com/reel/DhdM3XcJ0Bi/
 
 ## 26/12/2026, carrossel "Barro ou PVC: qual pesa menos?" (v/2026-12-26/) https://www.instagram.com/p/DhbUt3IDq9C/
 - 1 | Pexels 29949907 | telhado de barro visto de cima com a cidade ao fundo, Espírito Santo
