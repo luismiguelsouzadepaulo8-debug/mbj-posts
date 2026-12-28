@@ -55,6 +55,10 @@ Formato: `lâmina | origem e código | o que aparece`
 - 5 | Pexels 164005 | tábuas em pé com nós
 - 6 | site da loja, img/fachada.webp | fachada da loja
 
+## 28/12/2026, reel "Telha nova, goteira velha?" (v/2026-12-28-goteira/)
+- animação 3D, sem foto de banco
+- PUBLICADO às 12h: https://www.instagram.com/reel/DhfxugSOU8b/
+
 ## 28/12/2026, carrossel "Janela de abrir ou de correr?" (v/2026-12-28-carrossel/) PRONTO, a programar
 - 1 | Pexels 18062758 | casa colonial branca e azul, Sabará (MG)
 - 2 | Pexels 40735587 | detalhe de janela de madeira aberta (página sem o local)
