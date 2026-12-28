@@ -59,7 +59,7 @@ Formato: `lâmina | origem e código | o que aparece`
 - animação 3D, sem foto de banco
 - PUBLICADO às 12h: https://www.instagram.com/reel/DhfxugSOU8b/
 
-## 28/12/2026, carrossel "Janela de abrir ou de correr?" (v/2026-12-28-carrossel/) PRONTO, a programar
+## 28/12/2026, carrossel "Janela de abrir ou de correr?" (v/2026-12-28-carrossel/) https://www.instagram.com/p/DhgeQ-NERrg/
 - 1 | Pexels 18062758 | casa colonial branca e azul, Sabará (MG)
 - 2 | Pexels 40735587 | detalhe de janela de madeira aberta (página sem o local)
 - 3 | Pexels 30767883 | quarto com porta de vidro de correr e sofá vermelho, Santa Teresa (ES)
