@@ -47,7 +47,7 @@ Formato: `lâmina | origem e código | o que aparece`
 - 1 a 5 | imagem 3D feita em código (telhado com ripa, caibro e linha), sem foto de banco
 - 6 | site da loja, img/fachada.webp | fachada da loja
 
-## 29/12/2026, carrossel "Nó na madeira: aceita ou recusa?" (v/2026-12-29-carrossel/) PRONTO, a programar
+## 29/12/2026, carrossel "Nó na madeira: aceita ou recusa?" (v/2026-12-29-carrossel/) https://www.instagram.com/p/DhiS6nfiBKn/
 - 1 | Pexels 129733 | textura de madeira com nó
 - 2 | Pexels 31717384 | tábuas cinzas com nós escuros
 - 3 | Pexels 4710227 | tábuas claras com nós, vista de perto
