@@ -76,7 +76,7 @@ Formato: `lâmina | origem e código | o que aparece`
 - 6 | site da loja, img/fachada.webp | fachada da loja
 
 ## 29/12/2026, reel "Tirou 1 parede. O telhado desceu." (v/2026-12-29-parede/reel.mp4)
-- animação 3D feita em código, sem foto de banco. No final, logo da loja. Agendado para 18h30 de Sobral
+- animação 3D feita em código, sem foto de banco. No final, logo da loja. PUBLICADO às 18h28: https://www.instagram.com/reel/DhjCu4ZKMqv/
 
 ## 27/12/2026, reel "10 cm jogaram essa peça fora" (v/2026-12-27/reel-10cm.mp4)
 - animação 3D feita em código, sem foto de banco. No final, Madeirito oficial (img/lz/fala.webp) e logo da loja. https://www.instagram.com/reel/DhdM3XcJ0Bi/
