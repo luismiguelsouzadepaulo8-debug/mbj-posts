@@ -43,7 +43,7 @@ Formato: `lâmina | origem e código | o que aparece`
 - 5 | Pexels 29278167 | canto de parede de tijolo (local não conferido)
 - 6 | site da loja, img/fachada.webp | fachada da loja
 
-## 30/12/2026, carrossel "Qual dessas é a ripa?" (v/2026-12-30-carrossel/) PRONTO, a programar
+## 30/12/2026, carrossel "Qual dessas é a ripa?" (v/2026-12-30-carrossel/) https://www.instagram.com/p/Dhk3oAuja96/
 - 1 a 5 | imagem 3D feita em código (telhado com ripa, caibro e linha), sem foto de banco
 - 6 | site da loja, img/fachada.webp | fachada da loja
 
