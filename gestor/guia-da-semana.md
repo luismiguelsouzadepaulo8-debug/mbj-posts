@@ -35,7 +35,7 @@ https://raw.githubusercontent.com/luismiguelsouzadepaulo8-debug/mbj-posts/main/g
 
 ## Horários de postagem (horário de Sobral)
 - Carrossel: 11h30 de domingo a sexta · 9h no sábado · SÓ em 28/12 e no DOM 03/01: 18h30, porque o reel sai às 12h
-- Reel: 18h30 · SÓ em 28/12, 02/01 e 03/01: 12h · SÓ em 04/01: 17h30 (Luis, 30/12)
+- Reel: 18h30 · SÓ em 28/12, 02/01 e 03/01: 12h · EXTRA em 30/12: reel do prego às 17h30 (Luis, 30/12), além do cano às 18h30
 - Fora as exceções acima, NENHUM horário muda nesta semana. Os 6 reels com 1.500 visualizações ou mais saíram às 8h41, 9h44, 12h01, 15h01, 17h41 e 20h31: o horário não explica o resultado. O 11h30 do carrossel só teve um teste, na véspera de Natal. Os horários do Metricool vêm zerados, porque o Instagram não está ligado lá.
 - A loja reabriu em 28/12. Todo domingo está fechada. Em 31/12, 01/01 e 02/01 os posts saem normalmente, com a loja aberta ou fechada (Luis, 25/12). Como o horário desses dias não foi informado, não dizer que a loja abre nem que fecha: chamar só para o WhatsApp.
 
@@ -63,7 +63,7 @@ https://raw.githubusercontent.com/luismiguelsouzadepaulo8-debug/mbj-posts/main/g
 - SEX 01/01, 18h30: "2 cm fizeram essa porta raspar" (série "Erros de poucos centímetros"). FEITO EM OUTRA CONVERSA: o agente de reel não faz este. APROVADO PELO GESTOR em 27/12 (teste até 03/01). Quem publica é a conversa "Programar os posts da semana".
 - SÁB 02/01, 12h: saco de cimento, de 50 para 25 kg (uns 30 s, teste de reel longo). FEITO EM OUTRA CONVERSA: o agente de reel não faz este. APROVADO PELO GESTOR em 27/12 (teste até 03/01). Quem publica é a conversa "Programar os posts da semana".
 - DOM 03/01, 12h: "3 cm estragaram essa tábua" (série "Erros de poucos centímetros"; antes chamado "Essa madeira estragou antes da obra começar"). Tábua no sol e no chão entorta; a mesma, na sombra, apoiada e ventilada, continua reta. Final: "A sua está no sol ou na sombra?". FEITO EM OUTRA CONVERSA: o agente de reel não faz este. APROVADO PELO GESTOR em 27/12 (teste até 03/01). Quem publica é a conversa "Programar os posts da semana".
-- SEG 04/01, ÀS 17h30: "1 prego errado rachou a ripa inteira". [[JÁ PRONTO E APROVADO PELO LUIS em 30/12 ("posta 17:30"), em v/2027-01-04-prego. Publicação marcada na conversa "Criar reel do prego que rachou": a tarefa Reel NÃO cria nem publica outro neste dia.]] Prego grosso abre a ripa; o ripal não. Final: "Já rachou ripa na sua obra?"
+- SEG 04/01, 18h30: LIVRE. O reel do prego, que era deste dia, foi antecipado pelo Luis para 30/12 às 17h30 (arquivos em v/2027-01-04-prego): não repetir. O gestor define o tema; sem tema definido aqui, a tarefa Reel não cria post.
 - QUA 06/01: A DEFINIR pelo gestor em 04/01. Sem tema definido aqui, o agente de reel não cria post. Sugestão: escolher pela taxa de pulos dos episódios 2 (porta, 01/01) e 3 (3 cm, 03/01). Se os dois ficarem até 45%, fazer o episódio 4 de "Erros de poucos centímetros".
 - SEX 08/01: "Maçaranduba ou pinus: qual boia?". SÓ com teste real gravado na loja. Gancho no estilo que segura: abrir com as duas peças já caindo na água; o texto só afirma o que o teste mostrar. Sem o vídeo até 07/01, o gestor define outro em 04/01 ou o dia fica sem reel. A reserva do caramanchão NÃO serve nesta semana (mesmo assunto do carrossel de 06/01).
 - Reserva, NÃO USAR ANTES DE 17/01: "Essa cerca caiu. Por onde começou?" (o pé enterrado, na linha do chão).
