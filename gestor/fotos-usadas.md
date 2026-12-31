@@ -35,6 +35,9 @@ Formato: `lâmina | origem e código | o que aparece`
 - 5 | Pexels 30708775 | quarto de chalé de madeira, série de Santa Teresa (ES)
 - 6 | site da loja, img/fachada.webp | fachada da loja
 
+## 31/12/2026, reel "Essa tábua é a mesma?" (v/2026-12-31-tabua/reel-com-voz.mp4)
+- animação 3D feita em código, sem foto de banco. PUBLICADO às 18h24: https://www.instagram.com/reel/DhoL1bhP5u5/
+
 ## 31/12/2026, carrossel "Qual obra sai em 2027?" (v/2026-12-31-carrossel/) https://www.instagram.com/p/DhncdFviD5b/
 - 1 | Pexels 34640157 | obra com paredes de tijolo e escoras (página sem o local; autor com perfil em português)
 - 2 | Pexels 10201486 | vão de janela em parede antiga de tijolo (local não conferido)
