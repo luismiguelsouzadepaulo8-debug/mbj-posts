@@ -27,6 +27,9 @@ Formato: `lâmina | origem e código | o que aparece`
 - 5 | Pexels 37162560 | oficina com tábuas (local não conferido)
 - 6 | site da loja, img/fachada.webp | fachada da loja
 
+## 01/01/2027, reel "2 cm fizeram essa porta raspar" (v/2027-01-01-porta/reel-com-voz.mp4)
+- animação 3D feita em código, sem foto de banco. PUBLICADO às 18h23: https://www.instagram.com/reel/DhqwiTruJF4/
+
 ## 01/01/2027, carrossel "Pinus: dentro ou fora de casa?" (v/2027-01-01-carrossel/) https://www.instagram.com/p/DhqBOzpCNb-/
 - 1 | Pexels 30708776 | quarto de chalé de madeira, série de Santa Teresa (ES)
 - 2 | Pexels 39741633 | portão de ripas com cabras (local não conferido)
