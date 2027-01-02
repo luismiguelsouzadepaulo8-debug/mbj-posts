@@ -19,7 +19,7 @@ Formato: `lâmina | origem e código | o que aparece`
 - 5 | Pexels 41231991 | sítio em Pernambuco
 - 6 | site da loja, img/fachada.webp | fachada da loja
 
-## 02/01/2027, carrossel "Precisa de 2,7 m: compra quanto?" (v/2027-01-02-carrossel/) PRONTO, a programar
+## 02/01/2027, carrossel "Precisa de 2,7 m: compra quanto?" (v/2027-01-02-carrossel/) https://www.instagram.com/p/DhsU7wajINR/
 - 1 | Pexels 5973903 | mãos medindo peça com trena (local não conferido)
 - 2 | Pexels 12142000 | pilha de peças numeradas (local não conferido)
 - 3 | Pexels 8820184 | mão com luva e serra de corte (local não conferido)
